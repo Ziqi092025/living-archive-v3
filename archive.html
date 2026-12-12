@@ -55,6 +55,23 @@ html{scrollbar-gutter:stable}#about{overflow-anchor:none}body:has(#about[open]){
 .sequence .media{display:block;cursor:zoom-in;width:100%;padding:0;border:0;background:none;aspect-ratio:1;height:auto;min-height:0}.sequence .media img{display:block;width:100%;height:auto;object-fit:contain}
 .sequence h3{font:normal clamp(24px,2vw,34px) Georgia;color:var(--blue);margin:16px 0 6px}.sequence p{margin:0;font:17px/1.45 Georgia;color:var(--muted)}
 @media(max-width:680px){.archive .pager{gap:8px;flex-wrap:wrap}.pager em{font-size:14px;max-width:84px}.sequence{grid-template-columns:1fr;gap:20px}.sequence article{display:grid;grid-template-columns:38% 1fr;gap:5px 16px;align-content:center}.sequence .media{grid-row:1/3;align-self:center}.sequence h3{margin:0;font-size:21px;align-self:end}.sequence p{font-size:15px}.observations{padding:32px 5%}}
+</style><style>body #watch img{width:104px;height:59px;object-fit:contain;background:#081326}@media(max-width:600px){body #watch img{width:82px;height:46px}}
+ .sideArrow,.modal button.sideArrow,#viewer .sideArrow{position:absolute;top:var(--mid,45%);transform:translateY(-50%);width:clamp(40px,3.8vw,60px);height:clamp(40px,3.8vw,60px);border-radius:50%;border:1px solid #d3bd88;background:#fffdf5;color:#143e79;display:grid;place-items:center;font:30px/1 Georgia;padding:0;cursor:pointer;z-index:5;box-shadow:0 2px 9px #10234722;touch-action:manipulation}
+ .sideArrow.left,.modal button.sideArrow.left{left:1%;right:auto}.sideArrow.right,.modal button.sideArrow.right{right:1%;left:auto}
+ .sideArrow:hover,.sideArrow:focus-visible{background:#f6e8c4}
+ 
+.carousel{position:relative;--height:clamp(215px,24vw,460px);--mid:calc(var(--height)/2);margin:26px -4vw 0;padding:0 5vw 34px}
+.carousel .sideArrow.left{left:0}.carousel .sideArrow.right{right:0}
+.window{overflow:clip;position:relative}
+#works.gallery-grid{display:flex;gap:0;align-items:flex-start;margin:0;padding:0;width:100%;min-height:0;user-select:none}
+#works .card{box-sizing:border-box;flex:0 0 33.333333%;margin:0;padding:0 1.1vw;max-width:none}
+#works .card .media{display:grid;place-items:center;height:var(--height);background:transparent}
+#works .card .media img{width:100%;height:var(--height);max-height:none;object-fit:contain;background:none}
+#works.short .card{flex-basis:100%;text-align:center}#works.short .card blockquote{max-width:560px;margin:12px auto}
+#motionToggle{position:absolute;bottom:0;right:6vw;color:var(--blue);font:17px Georgia;border:1px solid #c5b288;border-radius:50%;width:37px;height:37px;background:none;cursor:pointer}
+#motionToggle[hidden],.carousel .sideArrow[hidden]{display:none}
+@media(max-width:980px){#works .card{flex-basis:50%}.carousel{--height:32vw;padding-inline:6vw}}
+@media(max-width:680px){#works .card{flex-basis:100%;padding:0 3vw}.carousel{--height:min(72vw,39svh);padding-inline:8vw;margin-top:12px}.carousel .sideArrow{font-size:25px}.carousel .sideArrow.left{left:2px}.carousel .sideArrow.right{right:2px}#works .card h3{margin-top:12px}}
 </style></head>
 <body>
   <div class="grain" aria-hidden="true"></div>
@@ -91,7 +108,7 @@ html{scrollbar-gutter:stable}#about{overflow-anchor:none}body:has(#about[open]){
           <button data-filter="note">Notes</button>
         </nav>
       </div>
-      <div class="gallery-grid">
+      <div class="carousel" role="region" aria-label="Selected works" aria-roledescription="carousel"><button class="sideArrow left" aria-label="Previous image" type="button">←</button><button class="sideArrow right" aria-label="Next image" type="button">→</button><div class="window"><div class="gallery-grid" id="works">
         <article class="card" data-type="encounter"><button class="media" aria-label="View Table 03 — Encounter"><img src="frame2.svg" alt="Table 03 — Encounter" /></button><h3>Table 03 — Encounter</h3><p>Curiosity sparked by a handmade trace.</p><small>July 28, 2026 · Café A</small></article>
         <article class="card" data-type="cafe"><button class="media" aria-label="View Café A — Afternoon light"><img src="3.webp" alt="Café A — Afternoon light" /></button><h3>Café A — Afternoon light</h3><p>The place shapes the encounter.</p><small>July 28, 2026</small></article>
         <article class="card" data-type="object" id="trio"><button class="media" aria-label="View Three Painted Bottles"><img src="three-bottles.webp" alt="Three hand-painted bottles with white, gold and blue flowers" /></button><h3>Three Painted Bottles</h3><p>Three floral motifs on hand-painted glass. Photographic composite.</p><small>Living Archive · Painted glass</small></article>
@@ -100,7 +117,7 @@ html{scrollbar-gutter:stable}#about{overflow-anchor:none}body:has(#about[open]){
         <article class="card" data-type="note"><button class="media" aria-label="View Note from the encounter"><img src="moment-5.webp" alt="A botanical sketch in blue and gold" /></button><h3>Note from the encounter</h3><p>A botanical sketch beside a memory of a garden.</p><small>July 28, 2026</small><blockquote>“He said the bottle reminded him of his grandmother’s garden.”</blockquote></article>
         <article class="card" data-type="cafe"><button class="media" aria-label="View Afterglow moment"><img src="frame8.svg" alt="Afterglow moment" /></button><h3>Afterglow moment</h3><p>Café detail · Light on the leaves.</p><small>July 28, 2026</small></article>
         <article class="card" data-type="cafe"><button class="media" aria-label="View Return"><img src="frame9.svg" alt="Return" /></button><h3>Return</h3><p>Back to the ordinary, carrying the feeling.</p><small>July 28, 2026</small></article>
-      </div>
+      </div></div><button id="motionToggle" type="button" aria-label="Pause slideshow">Ⅱ</button></div>
     </section>
 
     <section class="observations" data-scene="03">
@@ -118,7 +135,7 @@ html{scrollbar-gutter:stable}#about{overflow-anchor:none}body:has(#about[open]){
     </section>
   <footer class="endNav"><span>Participatory art research by Ziqi Liu · August 1, 2026</span><a class="homeLink" href="./">Back to map</a><a class="coverLink" href="#cover">Back to project cover</a><button type="button" id="sound" aria-pressed="true">Tap sounds on</button></footer></main>
 
-  <div class="modal" aria-hidden="true" role="dialog" aria-label="Expanded archive item"><figure><img alt="expanded archive item"/><figcaption></figcaption></figure><button aria-label="Close">×</button><a href="./" class="homeLink">Back to map</a></div>
+  <div class="modal" aria-hidden="true" role="dialog" aria-label="Expanded archive item"><figure><img alt="expanded archive item"/><figcaption></figcaption></figure><button aria-label="Close">×</button><a href="./" class="homeLink">Back to map</a><button class="sideArrow left" aria-label="Previous image" type="button">←</button><button class="sideArrow right" aria-label="Next image" type="button">→</button></div>
   <dialog id="about" aria-labelledby="name"><button class="close" aria-label="Close">×</button><div class="profile"><img src="ziqi.webp" loading="lazy" alt="Ziqi Liu"><div><h2 id="name">Ziqi Liu</h2><div class="role"><strong>Teaching Assistant in Marketing</strong><span>The Chinese University of Hong Kong, Shenzhen, China</span></div>
 <p class="label">Research interests</p><ul class="interests"><li>Participatory art and place attachment</li><li>Visual communication, consumer behavior and brand trust</li><li>Authorship and perceived authenticity in design with generative tools</li></ul>
 <p class="label">Education</p><p>MSc in Marketing · The University of Hong Kong (Hong Kong SAR, China)</p><p>Bachelor’s degree in Graphic Design · Saint Petersburg State University (Russia)</p></div></div></dialog>
@@ -138,59 +155,88 @@ window.addEventListener('pointermove', e => {
 // Archive filters with a soft re-layout.
 const filterButtons = qsa('.filters button');
 const cards = qsa('.card');
-const wall=qs('.gallery-grid'),pager=document.createElement('div');pager.className='pager';pager.hidden=true;wall.before(pager);
-pager.innerHTML='<button type="button" aria-label="Previous works">←</button><span aria-live="polite"></span><button type="button" aria-label="Next works">→</button>';
-wall.id='works';wall.setAttribute('aria-label','Selected works');wall.tabIndex=0;
-pager.insertAdjacentHTML('beforeend','<em>Swipe or use the arrows</em>');
-let subset=cards,idx=0;const [prev,next]=qsa('button',pager);
-const phone=matchMedia('(max-width:600px)'),tablet=matchMedia('(max-width:980px)');
-function pageSize(){return subset===cards?(phone.matches?1:tablet.matches?2:4):1}
-let previousIndex=0;function paint(animate=true){const movingForward=idx>previousIndex;previousIndex=idx;
- const size=pageSize(),pages=Math.ceil(subset.length/size);
- idx=Math.min(idx,pages-1);
- wall.classList.toggle('single',subset!==cards);pager.hidden=pages<2;
- qs('span',pager).textContent=(idx*size+1)+(size>1?'–'+Math.min(subset.length,(idx+1)*size):'')+' of '+subset.length;prev.disabled=idx===0;next.disabled=idx===pages-1;
- const current=subset.slice(idx*size,(idx+1)*size);
- cards.forEach(card=>card.hidden=!current.includes(card));
- wall.getAnimations().forEach(a=>a.cancel());
- if(animate&&!matchMedia('(prefers-reduced-motion: reduce)').matches)wall.animate([{opacity:.76,transform:'translateX('+(movingForward?14:-14)+'px)'},{opacity:1,transform:'none'}],{duration:250,easing:'ease-in-out'});
+function swipeOn(el,change){
+ let start=null,drag=false;
+ el.style.touchAction='pan-y pinch-zoom';
+ el.addEventListener('pointerdown',e=>{drag=false;start=e.isPrimary&&e.button===0?[e.clientX,e.clientY,e.pointerId]:null});
+ el.addEventListener('dragstart',e=>e.preventDefault());
+ window.addEventListener('pointercancel',()=>start=null);
+ window.addEventListener('pointerup',e=>{
+ if(!start||start[2]!==e.pointerId)return;
+ const dx=e.clientX-start[0],dy=e.clientY-start[1];start=null;
+ if(Math.abs(dx)<32||Math.abs(dx)<1.3*Math.abs(dy))return;
+ drag=true;change(dx<0?1:-1)
+ });
+ el.addEventListener('click',e=>{if(drag&&e.detail){e.preventDefault();e.stopPropagation();drag=false}},true)
 }
-prev.onclick=()=>{if(idx>0){idx--;paint()}};next.onclick=()=>{if((idx+1)*pageSize()<subset.length){idx++;paint()}};
-let origin,swiped=false;
-wall.addEventListener('pointerdown',e=>{swiped=false;origin=e.isPrimary&&e.button===0?[e.clientX,e.clientY,e.pointerId]:null});
-wall.addEventListener('dragstart',e=>e.preventDefault());
-window.addEventListener('pointercancel',()=>origin=null);
-window.addEventListener('pointerup',e=>{
- if(!origin||origin[2]!==e.pointerId)return;
- const dx=e.clientX-origin[0],dy=e.clientY-origin[1];origin=null;
- if(Math.abs(dx)<40||Math.abs(dx)<1.4*Math.abs(dy))return;
- swiped=true;(dx<0?next:prev).click()
-});
-wall.addEventListener('click',e=>{if(swiped&&e.detail){e.preventDefault();e.stopPropagation();swiped=false}},true);
-archiveKeys();
-function archiveKeys(){
- wall.parentElement.addEventListener('keydown',e=>{
- if(!['ArrowLeft','ArrowRight'].includes(e.key)||pager.hidden||e.target.closest('.filters'))return;
- e.preventDefault();(e.key==='ArrowRight'?next:prev).click();wall.focus({preventScroll:true})
- })
+const wall=qs('#works'),rail=qs('.carousel'),toggle=qs('#motionToggle');
+const reduce=matchMedia('(prefers-reduced-motion:reduce)');
+let subset=cards,playing=!reduce.matches,visible=false,job,animation,finish,holding=false;
+const sides=qsa('.sideArrow',rail);
+function schedule(wait=3200){
+ clearTimeout(job);
+ if(!visible||!playing||holding||document.hidden||animation||subset.length<2)return;
+ job=setTimeout(()=>{
+ if(document.querySelector('.modal.show,dialog[open]')||wall.contains(document.activeElement)){schedule(900);return}
+ slide(1,true)
+ },wait)
 }
-for(const m of [phone,tablet])m.addEventListener('change',()=>{idx=0;paint(false)});
-paint(false);
-filterButtons.forEach(btn=>btn.onclick=()=>{
- if(btn.classList.contains('active'))return;
+function slide(dir,auto=false){
+ if(subset.length<2)return;
+ clearTimeout(job);
+ if(animation)finish();
+ clearTimeout(job);
+ const width=wall.firstElementChild.getBoundingClientRect().width;
+ if(dir<0)wall.prepend(wall.lastElementChild);
+ const offset='translateX(-'+width+'px)';
+ const frames=[{transform:'translateX(0)'},{transform:offset}];
+ const a=animation=wall.animate(dir>0?frames:frames.reverse(),{duration:reduce.matches?0:auto?3800:480,easing:'cubic-bezier(.35,0,.25,1)',fill:'both'});
+ finish=()=>{if(animation!==a)return;animation=null;if(dir>0)wall.append(wall.firstElementChild);a.cancel();sync();schedule(auto?3500:6700)};
+ a.onfinish=finish;
+}
+function sync(){
+ const count=Math.round(wall.clientWidth/wall.firstElementChild.getBoundingClientRect().width);
+ [...wall.children].forEach((card,i)=>qs('.media',card).tabIndex=i>=count?-1:0);
+}
+function filter(btn){
+ if(animation)finish();
  filterButtons.forEach(b=>{b.classList.toggle('active',b===btn);b.setAttribute('aria-pressed',String(b===btn))});
- subset=btn.dataset.filter==='all'?cards:cards.filter(c=>c.dataset.type===btn.dataset.filter);idx=0;paint()
-});
+ subset=btn.dataset.filter==='all'?cards:cards.filter(c=>c.dataset.type===btn.dataset.filter);
+ wall.replaceChildren(...subset);wall.classList.toggle('short',subset.length<=3);
+ sides.forEach(b=>b.hidden=subset.length<2);toggle.hidden=subset.length<2;
+ sync();schedule(1800)
+}
+filterButtons.forEach(btn=>btn.onclick=()=>filter(btn));
+sides.forEach((b,i)=>b.onclick=()=>slide(i?1:-1));
+swipeOn(wall,slide);
+rail.onkeydown=e=>{if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();const d=e.key==='ArrowLeft'?-1:1;sides[d>0?1:0].focus({preventScroll:true});slide(d)}};
+wall.addEventListener('pointerdown',()=>{holding=true;clearTimeout(job);animation?.pause()});
+for(const evt of ['pointerup','pointercancel'])window.addEventListener(evt,()=>{if(holding){holding=false;if(playing)animation?.play();schedule(6000)}});
+function controls(){toggle.textContent=playing?'Ⅱ':'▶';toggle.title=playing?'Pause slideshow':'Play slideshow';toggle.setAttribute('aria-label',toggle.title)}
+toggle.onclick=()=>{playing=!playing;controls();if(playing)animation?.play();else animation?.pause();schedule(100)};
+filter(filterButtons[0]);controls();
+new IntersectionObserver(([e])=>{visible=e.isIntersecting&&e.intersectionRatio>=0.15;if(!visible)animation?.pause();else if(playing)animation?.play();schedule(1500)},{threshold:0.15}).observe(wall.parentElement);
+document.addEventListener('visibilitychange',()=>schedule());
+new ResizeObserver(()=>{if(animation)finish();sync()}).observe(wall.parentElement);
 const modal=qs('.modal'),modalImg=qs('img',modal),caption=qs('figcaption',modal);
 let opener;
+function cycle(dir){
+ const group=opener.closest('.sequence')?qsa('.sequence .media'):subset.map(c=>qs('.media',c));
+ group[(group.indexOf(opener)+dir+group.length)%group.length].click()
+}
+qsa('.sideArrow',modal).forEach((b,i)=>b.onclick=()=>cycle(i?1:-1));
+swipeOn(qs('figure',modal),cycle);
+modal.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')cycle(-1);if(e.key==='ArrowRight')cycle(1)});
+
 qsa('.media').forEach(button=>button.onclick=()=>{
- opener=button;
+ opener=button;clearTimeout(job);animation?.pause();
+ qsa('.sideArrow',modal).forEach(b=>b.style.display=subset.length<2&&!button.closest('.sequence')?'none':'grid');
  const card=button.closest('article');
  modalImg.src=qs('img',button).src;modalImg.alt=qs('h3',card).textContent;
  caption.textContent=modalImg.alt+' — '+(qs('blockquote',card)||qs('p',card)).textContent;
  modal.classList.add('show');modal.setAttribute('aria-hidden','false');qs('button',modal).focus({preventScroll:true});
 });
-function closeModal(){if(!modal.classList.contains('show'))return;modal.classList.remove('show');modal.setAttribute('aria-hidden','true');opener.focus({preventScroll:true})}
+function closeModal(){if(!modal.classList.contains('show'))return;modal.classList.remove('show');modal.setAttribute('aria-hidden','true');if(playing)animation?.play();schedule(5000);(opener.tabIndex<0?sides[1]:opener).focus({preventScroll:true})}
 qs('button',modal).onclick=closeModal;modal.onclick=e=>{if(e.target===modal)closeModal()};
 window.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
 const enter=qs('.hero a'),cover=qs('#cover'),archive=qs('#archive');
@@ -213,6 +259,7 @@ for(const action of ['wheel','touchstart','pagehide'])window.addEventListener(ac
 enter.onclick=e=>{e.preventDefault();if(location.hash!=='#archive')history.pushState({scene:2},'','#archive');navigateScene(true)};
 qsa('.coverLink').forEach(a=>a.onclick=e=>{e.preventDefault();history.replaceState({scene:1},'',location.pathname+location.search);navigateScene(false)});
 window.addEventListener('popstate',()=>navigateScene(location.hash==='#archive',false));
+if(location.hash==='#archive')window.addEventListener('load',()=>navigateScene(true,false));
 const about=qs('#about');
 qs('#bio').onclick=()=>{halt();about.showModal()};
 qs('.close',about).onclick=()=>about.close();
