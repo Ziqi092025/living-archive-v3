@@ -7,7 +7,7 @@ main{min-height:calc(100svh - 161px);padding:2.3vw 0;gap:1%}.intro{width:36%;pad
 .study{display:block;width:94%;margin:3% 0 2%;cursor:zoom-in}.study img{width:100%;display:block;mix-blend-mode:multiply;transition:transform .35s}.study:hover img{transform:scale(1.04)}
 .mapArea{width:63%;text-align:center}.mapArea svg{display:block;width:100%;max-height:72svh;touch-action:manipulation}.mapHint{font:16px/1.55 Arial,sans-serif;color:#344660;padding:0 3%}.mapHint strong{display:block;font:normal 24px/1.3 Georgia,serif;color:var(--blue);margin-bottom:5px}.mapHint span{display:block}.mapArea .routeStatus{font:italic 16px/1.4 Georgia,serif;display:block;min-height:1.4em;color:#74501f}#viewer .tools #back{background:var(--blue);color:white;padding:9px 16px;border:0}#wall{filter:url(#pencil)}.room{cursor:pointer;outline:none}.room image{transition:transform .35s;transform-box:fill-box;transform-origin:center}.room:hover image,.room:focus image{transform:scale(1.09)}.room:focus rect,.room:hover rect{stroke:#be8a2b;stroke-width:3}text{font:21px Georgia,serif;fill:#183c6a}#walker,#trail{pointer-events:none}
 footer{padding:22px 0;border-top:1px solid var(--line);font-size:14px;color:#47628a}
-dialog{padding:0;border:none;width:min(94%,1060px);max-height:94dvh;background:var(--paper);color:inherit;overscroll-behavior:contain}dialog::backdrop{background:#0e2346b5}body:has(dialog[open]){overflow:hidden}.close{position:absolute;top:12px;right:12px;width:44px;height:44px;border-radius:50%;background:var(--paper);font-size:30px;z-index:2;line-height:1;border:1px solid var(--line)}#photo{display:block;width:100%;height:54dvh;object-fit:contain;background:#f2efe5;cursor:zoom-in}.panel{padding:24px 5% 32px}.panel p{max-width:68ch;font-size:18px}h2{font:normal 42px/1.15 Georgia,serif;letter-spacing:-.03em;margin:0 0 14px}.tools{margin-top:22px;flex-wrap:wrap;gap:14px 27px}.tools button{border-bottom:1px solid #879eb8;padding:4px 0}.tools button:last-child{margin-left:auto}#viewer.large{width:97%}.large #canvas{overflow:auto;height:75dvh}.large #photo{width:160%;height:auto;cursor:zoom-out}.large .panel{padding:0 5% 14px}.large .panel h2,.large .panel p{display:none}#about{width:min(92%,890px)}.profile{display:grid;grid-template-columns:38% 1fr;align-items:center;gap:5%;padding:7%}.profile img{width:100%}.profile p{font:17px/1.65 Arial,sans-serif;max-width:50ch;margin-top:15px}
+dialog{padding:0;border:none;width:min(94%,1060px);max-height:94dvh;background:var(--paper);color:inherit;overscroll-behavior:contain}dialog::backdrop{background:#0e2346b5}body:has(dialog[open]){overflow:hidden}.close{position:absolute;top:12px;right:12px;width:44px;height:44px;border-radius:50%;background:var(--paper);font-size:30px;z-index:2;line-height:1;border:1px solid var(--line)}#photo{display:block;width:100%;height:54dvh;object-fit:contain;background:#f2efe5;cursor:zoom-in}.panel{padding:24px 5% 32px}.panel p{max-width:68ch;font-size:18px}h2{font:normal 42px/1.15 Georgia,serif;letter-spacing:-.03em;margin:0 0 14px}.tools{margin-top:22px;flex-wrap:wrap;gap:14px 27px}.tools button{border-bottom:1px solid #879eb8;padding:4px 0}.tools button:last-child{margin-left:auto}#viewer.large{width:97%}.large #canvas{overflow:hidden;height:75dvh}.large #photo{width:100%;height:100%;cursor:zoom-out}.large .panel{padding:0 5% 14px}.large .panel h2,.large .panel p{display:none}#about{width:min(92%,890px)}.profile{display:grid;grid-template-columns:38% 1fr;align-items:center;gap:5%;padding:7%}.profile img{width:100%}.profile p{font:17px/1.65 Arial,sans-serif;max-width:50ch;margin-top:15px}
 @media(max-width:850px){header{padding:16px 0}.logo{font-size:25px}.flower{width:32px}nav{font-size:15px}main{min-height:auto;flex-direction:column;padding:34px 0 20px}.intro{width:100%;padding:0;position:relative}.study{display:none}h1{font-size:clamp(46px,11.8vw,80px);margin:14px 0 18px}h1 br{display:none}.intro p{max-width:52ch;font-size:18px}.eyebrow{font-size:13px}.mapArea{width:100%;margin:30px 0 12px}.mapArea svg{width:106%;margin:6px -3%;max-height:none}.mapHint{font-size:15px;padding:0}.mapHint strong{font-size:22px}.intro .line{display:inline-block;margin-top:15px}text{font-size:25px}footer{font-size:13px}.profile{display:block;padding:30px}.profile img{width:48%;margin-bottom:12px}#photo{height:42dvh}.tools{font-size:15px}.panel h2{font-size:33px}}
 @media(max-width:610px){header{display:block}nav{margin-top:14px;justify-content:space-between}.tools button:last-child{margin-left:0}.panel{padding:18px 6% 28px}.profile p{font-size:16px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
@@ -24,10 +24,12 @@ header.siteHead{position:sticky;top:0;z-index:65;background:#fcfaf3;border-botto
 #bio:hover,#bio:focus-visible{text-decoration:underline;text-underline-offset:5px}
 @media(max-width:760px){header.siteHead{padding:8px 5%;gap:0;flex-wrap:wrap}.siteHead .logo{font-size:24px;gap:7px}.siteHead .flower{width:30px;height:30px}#bio{font-size:15px}.siteHead .returnNav{order:3;flex-basis:100%;display:flex;justify-content:space-between;margin-top:5px;gap:8px;border-top:1px solid #d9dddc;padding-top:5px}.siteHead .returnNav a{font-size:15px;padding:9px 8px}.siteHead .returnNav .coverLink{padding-right:0}}
 @media(max-width:370px){.siteHead .returnNav a{font-size:14px}.siteHead .homeLink:before{display:none}.siteHead .logo{font-size:21px}.siteHead nav{gap:10px}}
-html{scrollbar-gutter:stable}#about{overflow-anchor:none}body:has(#about[open]){overflow-anchor:none}</style><style>#viewer:not(.large) #photo[src$="three-bottles.webp"]{height:auto;max-height:54dvh;background:#060f20}</style><style>.sprig{cursor:zoom-in;outline:none;touch-action:manipulation}.growth{transform:scale(.66);transition:transform .38s cubic-bezier(.22,.8,.25,1.24)}.halo{opacity:0;transition:opacity .22s}.sprig:focus-visible .halo,.sprig[aria-pressed=true] .halo{opacity:1}@media(hover:hover){.sprig:hover .growth{transform:scale(.87)}}.sprig[aria-pressed=true]{cursor:zoom-out}.sprig[aria-pressed=true] .growth{transform:scale(1.68)}@media(prefers-reduced-motion:reduce){.growth,.halo{transition:none}}</style><style>#sound{display:grid;place-items:center;width:38px;height:40px;color:#183c6a;border:none;background:none;cursor:pointer;padding:0}#sound:hover{color:#986916}#sound[aria-pressed=true] .muted,#sound[aria-pressed=false] .waves{display:none}.soundGroup{display:flex;align-items:center;gap:12px}@media(max-width:410px){.siteHead nav{gap:7px}.siteHead .logo{gap:4px;font-size:20px}.siteHead .flower{width:24px}.siteHead nav a,#bio{font-size:13px}#sound{width:32px}}</style><style>.study img{mask-image:linear-gradient(to right,transparent,#000 10% 90%,transparent)}#viewer:not(.large) #photo[src$="tabletop.webp"]{height:auto;max-height:54dvh}</style></head>
-<body id="archive"><header class="siteHead"><a class="logo" href="./"><svg class="flower" viewBox="-25 -25 50 50" aria-hidden="true"><defs><ellipse id="petal" cy="-13" rx="5" ry="11" fill="#406bb5"/></defs><use href="#petal"/><use href="#petal" transform="rotate(45)"/><use href="#petal" transform="rotate(90)"/><use href="#petal" transform="rotate(135)"/><use href="#petal" transform="rotate(180)"/><use href="#petal" transform="rotate(225)"/><use href="#petal" transform="rotate(270)"/><use href="#petal" transform="rotate(315)"/><circle r="6.5" fill="#f3c655"/></svg> Ziqi Liu</a><nav><a href="./">Art Research</a><button id="bio" aria-haspopup="dialog">About Me</button><button type="button" id="sound" aria-label="Tap sounds" aria-pressed="true" title="Mute tap sounds"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3z"/><path class="waves" d="M16 9q3 3 0 6m3-9q6 6 0 12"/><path class="muted" d="m16 10 5 5m0-5-5 5"/></svg></button></nav></header>
-<main><div class="intro"><div class="eyebrow">Participatory art research · 2026</div><h1>Living <br><i>Archive</i></h1><p>This study explores how a hand-painted bottle shapes visitors’ attention and sense of place in a café.</p><button class="study" aria-label="View sketches"><img src="tabletop.webp" alt="A café cup, painted bottle and open notebook in blue pencil"></button><a class="line projectLink" href="archive.html">View the Full Research Project</a></div>
-<div class="mapArea"><div class="mapHint" id="mapHint"><strong>Click any of the four pictures on the map</strong><span>Follow the blue flower. The artwork opens when it arrives.</span><span>Tap a sprig to enlarge it. Select “Back to map” to return.</span></div><svg role="group" aria-describedby="mapHint" viewBox="0 0 720 600" xmlns="http://www.w3.org/2000/svg" aria-label="Living Archive">
+html{scrollbar-gutter:stable}#about{overflow-anchor:none}body:has(#about[open]){overflow-anchor:none}</style><style>#viewer:not(.large) #photo[src$="three-bottles.webp"]{height:auto;max-height:54dvh;background:#060f20}</style><style>.sprig{cursor:zoom-in;outline:none;touch-action:manipulation}.growth{transform:scale(.66);transition:transform .38s cubic-bezier(.22,.8,.25,1.24)}.halo{opacity:0;transition:opacity .22s}.sprig:focus-visible .halo,.sprig[aria-pressed=true] .halo{opacity:1}@media(hover:hover){.sprig:hover .growth{transform:scale(.87)}}.sprig[aria-pressed=true]{cursor:zoom-out}.sprig[aria-pressed=true] .growth{transform:scale(1.68)}@media(prefers-reduced-motion:reduce){.growth,.halo{transition:none}}</style><style>#sound{display:grid;place-items:center;width:38px;height:40px;color:#183c6a;border:none;background:none;cursor:pointer;padding:0}#sound:hover{color:#986916}#sound[aria-pressed=true] .muted,#sound[aria-pressed=false] .waves{display:none}.soundGroup{display:flex;align-items:center;gap:12px}@media(max-width:410px){.siteHead nav{gap:7px}.siteHead .logo{gap:4px;font-size:20px}.siteHead .flower{width:24px}.siteHead nav a,#bio{font-size:13px}#sound{width:32px}}</style><style>.study img{mask-image:linear-gradient(to right,transparent,#000 10% 90%,transparent)}#viewer:not(.large) #photo[src$="tabletop.webp"]{height:auto;max-height:54dvh}</style><style>footer #sound{display:inline-flex;align-items:center;justify-content:center;width:auto;white-space:nowrap;font:13px Arial;padding:4px;color:#405a76}footer{flex-wrap:wrap;gap:8px}
+ #watch{display:inline-flex;justify-content:center;align-items:center;gap:10px;padding:13px 18px;background:#f6e8c4;border:1px solid #c29d52;color:#163860;font:21px/1.25 Georgia;cursor:pointer;white-space:nowrap;min-height:55px}#watch small{font:14px Arial}#watch svg{width:26px;height:26px}#watch:hover,#watch:focus-visible{background:#f0d593;text-decoration:none}#screening{margin:auto;padding:0;color:#173c67;background:#fcfaf3;width:min(94vw,1080px);border:none;max-height:96dvh}#screening::backdrop{background:#081735d9}#screening div{display:flex;justify-content:space-between;align-items:center;padding:6px 16px;font:21px Georgia}#screening button{background:none;border:0;color:inherit;cursor:pointer;padding:12px;font:16px Arial}#screening video{display:block;width:100%;aspect-ratio:16/9;max-height:calc(94dvh - 60px);background:#101c30}
+  .actions{display:flex;align-items:stretch;gap:12px;flex-wrap:wrap;margin-top:18px}.intro .actions .projectLink{margin:0;flex:1 1 260px;font-size:21px;padding:12px 14px}.actions #watch{flex:1 0 auto}#viewer.large{width:min(97vw,1680px);max-width:97vw}#viewer.large #canvas{height:calc(92dvh - 88px);display:grid;place-items:center;background:#f2efe5}#viewer.large #photo{height:100%;width:100%;max-height:calc(92dvh - 88px);object-fit:contain;touch-action:pinch-zoom}#viewer.large .tools{margin-top:12px}#viewer #photo{transition:height .28s ease}#viewer:not(.large) #photo{height:50dvh}.room{touch-action:manipulation}.room text{pointer-events:all}@media(max-width:850px){.intro .actions .projectLink{font-size:18px}.actions #watch{font-size:19px;min-height:48px;padding:9px 14px}#viewer:not(.large) #photo{height:auto;max-height:42dvh}#viewer.large .tools{gap:8px 14px}#viewer.large #canvas,#viewer.large #photo{height:calc(92dvh - 110px);max-height:calc(92dvh - 110px)}#viewer.large .panel{padding:0 3% 8px}}@media(max-width:600px) and (orientation:portrait){#viewer.large #canvas{height:auto;overflow:auto;display:block;text-align:left;justify-items:start}#viewer.large #photo{height:auto;width:124%;margin:0;max-width:none;touch-action:pan-x pinch-zoom}}@media(prefers-reduced-motion:reduce){#viewer #photo{transition:none}}</style></head>
+<body id="archive"><header class="siteHead"><a class="logo" href="./"><svg class="flower" viewBox="-25 -25 50 50" aria-hidden="true"><defs><ellipse id="petal" cy="-13" rx="5" ry="11" fill="#406bb5"/></defs><use href="#petal"/><use href="#petal" transform="rotate(45)"/><use href="#petal" transform="rotate(90)"/><use href="#petal" transform="rotate(135)"/><use href="#petal" transform="rotate(180)"/><use href="#petal" transform="rotate(225)"/><use href="#petal" transform="rotate(270)"/><use href="#petal" transform="rotate(315)"/><circle r="6.5" fill="#f3c655"/></svg> Ziqi Liu</a><nav><a href="./">Art Research</a><button id="bio" aria-haspopup="dialog">About Me</button></nav></header>
+<main><div class="intro"><div class="eyebrow">Participatory art research · 2026</div><h1>Living <br><i>Archive</i></h1><p>This study explores how a hand-painted bottle shapes visitors’ attention and sense of place in a café.</p><button class="study" aria-label="View sketches"><img src="tabletop.webp" alt="A café cup, painted bottle and open notebook in blue pencil"></button><div class="actions"><a class="line projectLink" href="archive.html">View the Full Research Project</a><button id="watch" aria-haspopup="dialog"><svg width="28" height="28" viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="14" stroke="currentColor" fill="none"/><path d="M12 9L21 15 12 21Z" fill="currentColor"/></svg>Watch Film <small>0:24</small></button></div></div>
+<div class="mapArea"><div class="mapHint" id="mapHint"><strong>Click any of the four pictures on the map</strong><span>Follow the blue flower or tap the same picture again to open it now.</span><span>Tap a sprig to enlarge it. Select “Back to map” to return.</span></div><svg role="group" aria-describedby="mapHint" viewBox="0 0 720 600" xmlns="http://www.w3.org/2000/svg" aria-label="Living Archive">
 <defs><filter id="pencil" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence baseFrequency=".045" numOctaves="3" result="rough"/><feDisplacementMap in="SourceGraphic" in2="rough" scale="4"/></filter>
 <pattern id="paper" width="15" height="15" patternUnits="userSpaceOnUse"><path d="M0 15L15 0" stroke="#b8a779" opacity=".17"/></pattern>
 <g id="leaf" fill="#89a085" stroke="#637c64"><path d="M0 0q-30 -4 -26 -28Q-2 -24 0 0M0 0q28 -4 26 -28Q2 -24 0 0M0 0q-16 -26 1 -44Q14 -24 0 0"/></g></defs>
@@ -38,9 +40,9 @@ html{scrollbar-gutter:stable}#about{overflow-anchor:none}body:has(#about[open]){
 </g>
 <path id="trail" stroke="#ba8423" stroke-width="3" fill="none" stroke-dasharray="2 8" stroke-linecap="round"/>
 <g id="rooms"></g><g id="walker" transform="translate(360 540)"><circle r="15" fill="#fffdf5" stroke="#cda355"/><g fill="#335ca8" id="petals"></g><circle r="5" fill="#ffca49"/></g><g class="sprig" role="button" tabindex="0" aria-label="Enlarge leaves 1" aria-pressed="false" transform="translate(112 290)"><circle r="39" fill="transparent"/><g class="growth"><circle class="halo" r="34" fill="#fffdf4" stroke="#c5ad72" stroke-width=".7"/><g transform="translate(0 21)"><use href="#leaf"/><path stroke="#e1e8bd" stroke-width="1.2" fill="none" d="M0 -1L-20 -22M0 -1L20 -22M0 -1L1 -37M0 -17l-5 -9M0 -21l5 -8"/></g></g></g><g class="sprig" role="button" tabindex="0" aria-label="Enlarge leaves 2" aria-pressed="false" transform="translate(607 357)"><circle r="39" fill="transparent"/><g class="growth"><circle class="halo" r="34" fill="#fffdf4" stroke="#c5ad72" stroke-width=".7"/><g transform="translate(0 21)"><use href="#leaf"/><path stroke="#e1e8bd" stroke-width="1.2" fill="none" d="M0 -1L-20 -22M0 -1L20 -22M0 -1L1 -37M0 -17l-5 -9M0 -21l5 -8"/></g></g></g><g class="sprig" role="button" tabindex="0" aria-label="Enlarge leaves 3" aria-pressed="false" transform="translate(343 176)"><circle r="39" fill="transparent"/><g class="growth"><circle class="halo" r="34" fill="#fffdf4" stroke="#c5ad72" stroke-width=".7"/><g transform="translate(0 21)"><use href="#leaf"/><path stroke="#e1e8bd" stroke-width="1.2" fill="none" d="M0 -1L-20 -22M0 -1L20 -22M0 -1L1 -37M0 -17l-5 -9M0 -21l5 -8"/></g></g></g></svg><span class="routeStatus" aria-live="polite"></span></div></main>
-<footer><span>© Ziqi Liu 2026</span><button id="reset">Reset route</button></footer>
+<footer><span>© Ziqi Liu 2026</span><button id="reset">Reset route</button><button type="button" id="sound" aria-pressed="true">Tap sounds on</button></footer>
 <dialog id="about" aria-labelledby="name"><button class="close" aria-label="Close">×</button><div class="profile"><img src="ziqi.webp" loading="lazy" alt="Ziqi Liu"><div><h2 id="name">Ziqi Liu</h2><div class="role"><strong>Teaching Assistant in Marketing</strong><span>The Chinese University of Hong Kong, Shenzhen, China</span></div>
-<p class="label">Research interests</p><ul class="interests"><li>Participatory art and place attachment</li><li>Visual communication, consumer behavior and brand trust</li><li>Authorship and perceived authenticity in design created with AI</li></ul>
+<p class="label">Research interests</p><ul class="interests"><li>Participatory art and place attachment</li><li>Visual communication, consumer behavior and brand trust</li><li>Authorship and perceived authenticity in design with generative tools</li></ul>
 <p class="label">Education</p><p>MSc in Marketing · The University of Hong Kong (Hong Kong SAR, China)</p><p>Bachelor’s degree in Graphic Design · Saint Petersburg State University (Russia)</p></div></div></dialog>
 <dialog id="viewer" aria-labelledby="title"><button class="close" aria-label="Close">×</button><div id="canvas"><img id="photo" alt=""></div><div class="panel"><h2 id="title"></h2><p id="story"></p><div class="tools"><button id="prev">Previous</button><button id="next">Next</button><button id="zoom"></button><button id="back">Back to map</button></div></div></dialog>
 <script>
@@ -48,7 +50,7 @@ const q=s=>document.querySelector(s), data=[
 [130,109,'studio','Studio','Blue and gold pigments sit beside the glass. The same two colours meet at the edges of the petals.'],
 [600,110,'cafe','Café','Light passes through the painted bottle and falls across the grain of the café table.'],
 [560,477,'three-bottles','Light','Three studies on glass. White petals hold the light, gold edges catch it, and a string of lights traces the blue rose.'],
-[169,470,'scene-4','Notebook','A pencil and an olive sprig rest on the cover of the field notebook.']];
+[169,470,'blank-pages','Notebook','A blank page and a pencil leave room for the next observation.']];
 const paths=[[[360,540],[300,540],[300,360],[420,360],[420,240],[300,240],[300,180],[300,120],[190,120],[190,183]],[[360,540],[300,540],[300,360],[420,360],[420,240],[540,240],[540,181],[571,181]],[[360,540],[360,480],[464,480],[464,420],[643,412],[643,475]],[[360,540],[300,540],[300,360],[240,360],[250,420],[250,480]]];
 let at=-1,frame;
 const flower=q('#walker'),line=q('#trail');for(let i=0;i<8;i++)q('#petals').innerHTML+='<ellipse cy="-8" rx="2.8" ry="5" transform="rotate('+i*45+')"/>';
@@ -61,15 +63,15 @@ function draw(){
 q('#rooms').innerHTML=data.slice(0,4).map(([x,y,n,en],j)=>'<g class="room" role="button" tabindex="0" aria-label="'+en+'" transform="translate('+x+' '+y+')"><rect x="-62" y="-58" width="124" height="94" fill="#fffdf7" stroke="'+(at===j?'#c58b27':'#476a94')+'" stroke-width="'+(at===j?3:1)+'"/><image href="'+sourceFor(n)+'" x="-56" y="-52" width="112" height="82" preserveAspectRatio="xMidYMid meet"/><text text-anchor="middle" y="58">'+en+'</text></g>').join('');
 
 document.querySelectorAll('.room').forEach((r,j)=>{r.onclick=()=>travel(j);r.onkeydown=e=>{if(!e.repeat&&(e.key==='Enter'||e.key===' ')){e.preventDefault();travel(j)}}})}
-function zoom(big){q("#canvas").scrollTo(0,0);viewer.scrollTop=0;viewer.classList.toggle('large',big);q('#zoom').textContent=big?'Fit image':'Enlarge'}
+function zoom(big){q("#canvas").scrollTo(0,0);viewer.scrollTop=0;viewer.classList.toggle('large',big);q('#zoom').textContent=big?'Fit image':'Enlarge';q('#zoom').setAttribute('aria-pressed',String(big));if(big){const box=q('#canvas');box.scrollLeft=(box.scrollWidth-box.clientWidth)/2}}
 const quiet=()=>matchMedia('(prefers-reduced-motion: reduce)').matches;
-let walked=[[360,540]],ticket=0;
-function stop(){q('.routeStatus').textContent='';clearTimeout(timer);cancelAnimationFrame(frame);ticket++}
+let pending=null,finishRoute=null;let walked=[[360,540]],ticket=0;
+function stop(){pending=null;finishRoute=null;q('.routeStatus').textContent='';clearTimeout(timer);cancelAnimationFrame(frame);ticket++}
 async function show(j){
  const request=++ticket;
  current=(j+data.length)%data.length;
  const d=data[current],img=new Image();img.src=sourceFor(d[2]);
- await img.decode().catch(()=>{});
+ await Promise.race([img.decode().catch(()=>{}),new Promise(done=>setTimeout(done,650))]);
  if(request!==ticket||bio.open)return;
  const photo=q('#photo');
  if(viewer.open&&!quiet()){
@@ -81,6 +83,7 @@ async function show(j){
  q('.routeStatus').textContent='';if(!viewer.open)viewer.showModal();else if(!quiet())photo.animate([{opacity:0},{opacity:1}],{duration:900});
 }
 function travel(j){unfold(null);
+ if(j>=0&&pending===j){finishRoute();return}
  stop();
  q('.routeStatus').textContent=j<0?'Returning to the entrance…':'On the way to '+data[j][3]+'…';
  const startPath=walked.map(p=>p.slice()),to=j<0?[[360,540]]:paths[j];
@@ -89,9 +92,20 @@ function travel(j){unfold(null);
  const route=startPath.slice(n).reverse().concat(to.slice(n-1)),fork=startPath.length-n;
  const lengths=[0];for(let a=1;a<route.length;a++)lengths.push(lengths[a-1]+Math.hypot(route[a][0]-route[a-1][0],route[a][1]-route[a-1][1]));
  const len=lengths.at(-1),duration=quiet()||!len?0:Math.min(6300,2350+len*3.6);
- let elapsed=0,last=performance.now();
+ const start=performance.now();
+ pending=j;
+ let ended=false;
+ finishRoute=()=>{
+   if(ended)return;ended=true;cancelAnimationFrame(frame);clearTimeout(timer);
+   at=j;walked=to;pending=null;draw();
+   flower.setAttribute('transform','translate('+to.at(-1).join(' ')+')');
+   line.setAttribute('d',j<0?'':'M'+route.join(' L'));
+   q('.routeStatus').textContent='';
+   if(j>=0)show(j);
+ };
+ timer=setTimeout(finishRoute,duration+(quiet()||!duration?0:550));
  function step(now){
-   elapsed+=Math.min(65,now-last);last=now;
+   const elapsed=Math.max(0,now-start);
    const f=duration?Math.min(1,elapsed/duration):1,dist=len*(f-Math.sin(2*Math.PI*f)*.075);
    let k=0;while(k+1<lengths.length&&lengths[k+1]<=dist)k++;
    const a=route[k],b=route[k+1]||a,t=(dist-lengths[k])/((lengths[k+1]-lengths[k])||1),pos=a.map((v,i)=>v+(b[i]-v)*t);
@@ -100,8 +114,7 @@ function travel(j){unfold(null);
    line.setAttribute('d','M'+route.slice(0,k+1).concat([pos]).join(' L'));
    flower.setAttribute('transform','translate('+pos.join(' ')+')');
    if(f<1){frame=requestAnimationFrame(step);return}
-   at=j;walked=to;draw();q('.routeStatus').textContent=j<0?'':'Arrived · '+data[j][3];
-   if(j<0)line.setAttribute('d','');else timer=setTimeout(()=>show(j),quiet()?0:850)
+   if(!duration)finishRoute();
  }
  frame=requestAnimationFrame(step)
 }
@@ -124,7 +137,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')unfold(null);if(!e.r
  const toggle=document.getElementById('sound');
  let enabled=true,ctx;
  try{enabled=localStorage.getItem('la-clicks')!=='off'}catch{}
- function syncSound(){toggle.setAttribute('aria-pressed',String(enabled));toggle.title=enabled?'Mute tap sounds':'Enable tap sounds'}
+ function syncSound(){toggle.textContent=enabled?"Tap sounds on":"Tap sounds off";toggle.setAttribute('aria-pressed',String(enabled));toggle.title=enabled?'Mute tap sounds':'Enable tap sounds'}
  function tick(){
   if(!enabled)return;
   try{
@@ -145,4 +158,12 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')unfold(null);if(!e.r
  document.addEventListener('click',e=>{const el=e.target.closest('button,a,[role=button],#photo');if(el&&el!==toggle)tick()},true);
  document.addEventListener('keydown',e=>{if(!e.repeat&&['Enter',' '].includes(e.key)&&e.target.closest('.room'))tick()},true);
 })();
+</script><dialog id="screening" aria-label="Living Archive film"><div>Living Archive<button id="exitFilm">Close ×</button></div><video controls playsinline preload="none" aria-label="Living Archive, a visual study with instrumental music"><source src="Living-Archive.mp4" type="video/mp4"><source src="Living-Archive.webm" type="video/webm"></video></dialog>
+<script>
+(()=>{const d=document.getElementById('screening'),v=d.querySelector('video');
+document.getElementById('watch').onclick=()=>{stop();d.showModal();v.play().catch(()=>{})};
+document.getElementById('exitFilm').onclick=()=>d.close();
+d.addEventListener('close',()=>{v.pause();v.currentTime=0});
+d.onclick=e=>{if(e.target===d)d.close()};
+window.addEventListener('pagehide',()=>v.pause())})();
 </script></body></html>
