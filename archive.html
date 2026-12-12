@@ -44,12 +44,12 @@ header.siteHead{position:sticky;top:0;z-index:65;background:#fcfaf3;border-botto
 @media(max-width:760px){#archive{scroll-margin-top:110px}.profile{display:block;padding:30px}.profile img{width:48%;margin-bottom:12px}.timeline-room-shell{display:block}.timeline .timeline-chapter{padding-top:16px}.times{margin-bottom:14px}.times button{font:14px/1.35 Arial,sans-serif;padding:10px 7px}.timeline-room .evidence-frame{height:clamp(165px,53vw,275px)}.timeline-intro{gap:12px;margin-bottom:8px}.timeline-lead{font-size:17px}.endNav span{flex-basis:100%;margin-bottom:10px}.reflection .secret-message{font-size:20px}}
 @media(max-width:600px){.gallery-grid:not(.single){grid-template-columns:1fr}.gallery-grid:not(.single) .media img{max-height:42svh;object-fit:contain}.pager{margin:4px 0 12px}.section-title .filters{margin-top:8px}.gallery-grid.single .card .media img{max-height:42svh}.timeline-chapter>p:not(.chapter-kicker){font-size:16px}}
 html{scrollbar-gutter:stable}#about{overflow-anchor:none}body:has(#about[open]){overflow-anchor:none}</style>
-<style>#trio .media img{object-fit:contain;transform:none;background:#071021}.gallery-grid.single #trio{max-width:760px}.gallery-grid.single #trio img{height:auto;max-height:46vh}</style></head>
+<style>#trio .media img{object-fit:contain;transform:none;background:#071021}.gallery-grid.single #trio{max-width:760px}.gallery-grid.single #trio img{height:auto;max-height:46vh}</style><style>.choices{display:flex;gap:10px 20px;align-items:center;flex-wrap:wrap;order:2;margin:18px 0}.hero .choices .button{margin:0;padding:16px 18px;gap:12px}#watch{display:flex;align-items:center;gap:8px;background:transparent;border:0;padding:9px 0;font:18px Georgia;color:#183c6a;cursor:pointer}#watch:hover{text-decoration:underline;text-underline-offset:5px}#watch small{font:14px Arial}#screening{margin:auto;padding:0;color:#173c67;background:#fcfaf3;width:min(94vw,1080px);border:none;max-height:96dvh}#screening::backdrop{background:#081735d9}#screening div{display:flex;justify-content:space-between;align-items:center;padding:6px 16px;font:21px Georgia}#screening button{background:none;border:0;color:inherit;cursor:pointer;padding:12px;font:16px Arial}#screening video{display:block;width:100%;aspect-ratio:16/9;max-height:calc(94dvh - 60px);background:#101c30}</style><style>#sound{display:grid;place-items:center;width:38px;height:40px;color:#183c6a;border:none;background:none;cursor:pointer;padding:0}#sound:hover{color:#986916}#sound[aria-pressed=true] .muted,#sound[aria-pressed=false] .waves{display:none}.soundGroup{display:flex;align-items:center;gap:12px}@media(max-width:410px){.siteHead nav{gap:7px}.siteHead .logo{gap:4px;font-size:20px}.siteHead .flower{width:24px}.siteHead nav a,#bio{font-size:13px}#sound{width:32px}}</style><style>@media(max-width:680px){.choices{display:contents}#watch{order:0;align-self:flex-start}.hero .choices .button{margin:12px 0}}</style></head>
 <body>
   <div class="grain" aria-hidden="true"></div>
   <div class="cursor-glow" aria-hidden="true"></div>
   <header class="topbar siteHead"><a class="logo" href="./"><svg class="flower" viewBox="-25 -25 50 50" aria-hidden="true"><defs><ellipse id="petal" cy="-13" rx="5" ry="11" fill="#406bb5"/></defs><use href="#petal"/><use href="#petal" transform="rotate(45)"/><use href="#petal" transform="rotate(90)"/><use href="#petal" transform="rotate(135)"/><use href="#petal" transform="rotate(180)"/><use href="#petal" transform="rotate(225)"/><use href="#petal" transform="rotate(270)"/><use href="#petal" transform="rotate(315)"/><circle r="6.5" fill="#f3c655"/></svg> Ziqi Liu</a><nav class="returnNav"><a class="homeLink" href="./">Back to map</a><a class="coverLink" href="#cover">Back to project cover</a></nav>
-<button id="bio" aria-haspopup="dialog">About Me</button>
+<div class="soundGroup"><button type="button" id="sound" aria-label="Tap sounds" aria-pressed="true" title="Mute tap sounds"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3z"/><path class="waves" d="M16 9q3 3 0 6m3-9q6 6 0 12"/><path class="muted" d="m16 10 5 5m0-5-5 5"/></svg></button><button id="bio" aria-haspopup="dialog">About Me</button></div>
   </header>
 
   <main>
@@ -59,7 +59,7 @@ html{scrollbar-gutter:stable}#about{overflow-anchor:none}body:has(#about[open]){
         <h1>THIS BOTTLE<br/>WAS TOUCHED<br/>BY SOMEONE</h1>
         <p class="kicker">Hand-painted traces, emotion and authenticity in the AI-mediated café</p>
         <p>This research explores how hand-painted objects and real encounters in cafés create emotional resonance, place attachment and value in contrast to AI-generated visual culture.</p>
-        <a href="#archive" class="button">Enter the living archive <span>→</span></a>
+        <div class="choices"><a href="#archive" class="button">Enter the living archive <span>→</span></a><button id="watch" aria-haspopup="dialog"><svg width="28" height="28" viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="14" stroke="currentColor" fill="none"/><path d="M12 9L21 15 12 21Z" fill="currentColor"/></svg>Watch film <small>0:24</small></button></div>
         <p class="handnote">Each bottle is unique.<br/>Each light was placed by hand.</p>
       </div>
       <div class="hero-object bottle-glow" tabindex="0" aria-label="Glowing hand-painted bottle">
@@ -83,7 +83,7 @@ html{scrollbar-gutter:stable}#about{overflow-anchor:none}body:has(#about[open]){
       <div class="gallery-grid">
         <article class="card" data-type="encounter"><button class="media" aria-label="View Table 03 — Encounter"><img src="frame2.svg" alt="Table 03 — Encounter" /></button><h3>Table 03 — Encounter</h3><p>Curiosity sparked by a handmade trace.</p><small>July 28, 2026 · Café A · 7:14 PM</small></article>
         <article class="card" data-type="cafe"><button class="media" aria-label="View Café A — Afternoon light"><img src="3.webp" alt="Café A — Afternoon light" /></button><h3>Café A — Afternoon light</h3><p>The place shapes the encounter.</p><small>July 28, 2026 · 4:30 PM</small></article>
-        <article class="card" data-type="object" id="trio"><button class="media" aria-label="View Three Studies on Glass"><img src="three-bottles.webp" alt="Three hand-painted bottles with white, gold and blue flowers" /></button><h3>Three Studies on Glass</h3><p>Three floral motifs on hand-painted glass. AI-assisted photographic composite.</p><small>Living Archive · Object study</small></article>
+        <article class="card" data-type="object" id="trio"><button class="media" aria-label="View Three Studies on Glass"><img src="three-bottles.webp" alt="Three hand-painted bottles with white, gold and blue flowers" /></button><h3>Three Studies on Glass</h3><p>Three floral motifs on hand-painted glass. Photographic composite.</p><small>Living Archive · Object study</small></article>
         <article class="card" data-type="object"><button class="media" aria-label="View Table 03 — Response"><img src="study.webp" alt="Table 03 — Response" /></button><h3>Table 03 — Response</h3><p>A moment of connection.</p><small>July 28, 2026 · 7:16 PM</small></article>
         <article class="card" data-type="note"><button class="media" aria-label="View Field note"><img src="frame5.svg" alt="Field note" /></button><h3>Field note</h3><p>Sketching the memory while it is still warm.</p><small>July 28, 2026 · 7:30 PM</small><blockquote>“The bottle felt alive — not because it moved, but because someone had spent time with it.”</blockquote></article>
         <article class="card" data-type="note"><button class="media" aria-label="View Note from the encounter"><img src="frame7.svg" alt="Note from the encounter" /></button><h3>Note from the encounter</h3><p>A sentence carried home.</p><small>July 28, 2026 · 8:15 PM</small><blockquote>“He said the bottle reminded him of his grandmother’s garden.”</blockquote></article>
@@ -128,7 +128,7 @@ html{scrollbar-gutter:stable}#about{overflow-anchor:none}body:has(#about[open]){
 
   <div class="modal" aria-hidden="true" role="dialog" aria-label="Expanded archive item"><figure><img alt="expanded archive item"/><figcaption></figcaption></figure><button aria-label="Close">×</button><a href="./" class="homeLink">Back to map</a></div>
   <dialog id="about" aria-labelledby="name"><button class="close" aria-label="Close">×</button><div class="profile"><img src="ziqi.webp" loading="lazy" alt="Ziqi Liu"><div><h2 id="name">Ziqi Liu</h2><div class="role"><strong>Teaching Assistant in Marketing</strong><span>The Chinese University of Hong Kong, Shenzhen, China</span></div>
-<p class="label">Research interests</p><ul class="interests"><li>Participatory art and place attachment</li><li>Visual communication, consumer behavior and brand trust</li><li>Authorship and perceived authenticity in AI-assisted design</li></ul>
+<p class="label">Research interests</p><ul class="interests"><li>Participatory art and place attachment</li><li>Visual communication, consumer behavior and brand trust</li><li>Authorship and perceived authenticity in design created with AI</li></ul>
 <p class="label">Education</p><p>MSc in Marketing · The University of Hong Kong (Hong Kong SAR, China)</p><p>Bachelor’s degree in Graphic Design · Saint Petersburg State University (Russia)</p></div></div></dialog>
 <script>const qs=(s,p=document)=>p.querySelector(s); const qsa=(s,p=document)=>[...p.querySelectorAll(s)];
 
@@ -226,4 +226,38 @@ const bioDialog=document.getElementById('about');
 let savedPosition=0;
 document.getElementById('bio').addEventListener('click',()=>{savedPosition=window.scrollY},true);
 bioDialog.addEventListener('close',()=>{document.getElementById('bio').focus({preventScroll:true});window.scrollTo({top:savedPosition,behavior:'instant'})});
+</script><dialog id="screening" aria-label="Living Archive film"><div>Living Archive<button id="exitFilm">Close ×</button></div><video controls playsinline preload="none" aria-label="Living Archive, a visual study with instrumental music"><source src="Living-Archive.mp4" type="video/mp4"><source src="Living-Archive.webm" type="video/webm"></video></dialog>
+<script>
+(()=>{const d=document.getElementById('screening'),v=d.querySelector('video');
+document.getElementById('watch').onclick=()=>{halt();d.showModal();v.play().catch(()=>{})};
+document.getElementById('exitFilm').onclick=()=>d.close();
+d.addEventListener('close',()=>{v.pause();v.currentTime=0});
+d.onclick=e=>{if(e.target===d)d.close()};
+window.addEventListener('pagehide',()=>v.pause())})();
+</script><script>
+(()=>{
+ const toggle=document.getElementById('sound');
+ let enabled=true,ctx;
+ try{enabled=localStorage.getItem('la-clicks')!=='off'}catch{}
+ function syncSound(){toggle.setAttribute('aria-pressed',String(enabled));toggle.title=enabled?'Mute tap sounds':'Enable tap sounds'}
+ function tick(){
+  if(!enabled)return;
+  try{
+   ctx??=new (window.AudioContext||window.webkitAudioContext)();
+   if(ctx.state==='suspended'||ctx.state==='interrupted')ctx.resume().catch(()=>{});
+   const t=ctx.currentTime;
+   for(const [f,end,vol,len] of [[940,380,.078,.044],[2050,1280,.018,.016]]){
+    const o=ctx.createOscillator(),g=ctx.createGain();
+    o.frequency.setValueAtTime(f,t);o.frequency.exponentialRampToValueAtTime(end,t+len);
+    g.gain.setValueAtTime(.00001,t);g.gain.linearRampToValueAtTime(vol,t+.0015);g.gain.exponentialRampToValueAtTime(.00001,t+len);
+    o.connect(g);g.connect(ctx.destination);o.start(t);o.stop(t+len+.002)
+   }
+  }catch{}
+ }
+ syncSound();
+ toggle.onclick=()=>{enabled=!enabled;syncSound();try{localStorage.setItem('la-clicks',enabled?'on':'off')}catch{}tick()};
+ window.addEventListener('pageshow',()=>{try{enabled=localStorage.getItem('la-clicks')!=='off'}catch{}syncSound()});
+ document.addEventListener('click',e=>{const el=e.target.closest('button,a,[role=button],#photo');if(el&&el!==toggle)tick()},true);
+ document.addEventListener('keydown',e=>{if(!e.repeat&&['Enter',' '].includes(e.key)&&e.target.closest('.room'))tick()},true);
+})();
 </script></body></html>
