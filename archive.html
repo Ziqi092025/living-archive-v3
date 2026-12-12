@@ -46,7 +46,16 @@ header.siteHead{position:sticky;top:0;z-index:65;background:#fcfaf3;border-botto
 html{scrollbar-gutter:stable}#about{overflow-anchor:none}body:has(#about[open]){overflow-anchor:none}</style>
 <style>#trio .media img{object-fit:contain;transform:none;background:#071021}.gallery-grid.single #trio{max-width:760px}.gallery-grid.single #trio img{height:auto;max-height:46vh}</style><style>.choices{display:flex;gap:10px 20px;align-items:center;flex-wrap:wrap;order:2;margin:18px 0}.hero .choices .button{margin:0;padding:16px 18px;gap:12px}#watch{display:flex;align-items:center;gap:8px;background:transparent;border:0;padding:9px 0;font:18px Georgia;color:#183c6a;cursor:pointer}#watch:hover{text-decoration:underline;text-underline-offset:5px}#watch small{font:14px Arial}#screening{margin:auto;padding:0;color:#173c67;background:#fcfaf3;width:min(94vw,1080px);border:none;max-height:96dvh}#screening::backdrop{background:#081735d9}#screening div{display:flex;justify-content:space-between;align-items:center;padding:6px 16px;font:21px Georgia}#screening button{background:none;border:0;color:inherit;cursor:pointer;padding:12px;font:16px Arial}#screening video{display:block;width:100%;aspect-ratio:16/9;max-height:calc(94dvh - 60px);background:#101c30}</style><style>#sound{display:grid;place-items:center;width:38px;height:40px;color:#183c6a;border:none;background:none;cursor:pointer;padding:0}#sound:hover{color:#986916}#sound[aria-pressed=true] .muted,#sound[aria-pressed=false] .waves{display:none}.soundGroup{display:flex;align-items:center;gap:12px}@media(max-width:410px){.siteHead nav{gap:7px}.siteHead .logo{gap:4px;font-size:20px}.siteHead .flower{width:24px}.siteHead nav a,#bio{font-size:13px}#sound{width:32px}}</style><style>@media(max-width:680px){.choices{display:contents}#watch{order:0;align-self:flex-start}.hero .choices .button{margin:12px 0}}</style><style>.timeline-room .evidence-frame:has(img[src^="scene-"]){background:transparent}.gallery-grid.single .card:has(img[src="note.webp"]){max-width:530px}</style><style>@media(min-width:981px){section.reflection{grid-template-columns:minmax(0,760px);justify-content:center}}</style><style>footer #sound{display:inline-flex;align-items:center;justify-content:center;width:auto;white-space:nowrap;font:13px Arial;padding:4px;color:#405a76}footer{flex-wrap:wrap;gap:8px}
  #watch{display:inline-flex;justify-content:center;align-items:center;gap:10px;padding:13px 18px;background:#f6e8c4;border:1px solid #c29d52;color:#163860;font:21px/1.25 Georgia;cursor:pointer;white-space:nowrap;min-height:55px}#watch small{font:14px Arial}#watch svg{width:26px;height:26px}#watch:hover,#watch:focus-visible{background:#f0d593;text-decoration:none}#screening{margin:auto;padding:0;color:#173c67;background:#fcfaf3;width:min(94vw,1080px);border:none;max-height:96dvh}#screening::backdrop{background:#081735d9}#screening div{display:flex;justify-content:space-between;align-items:center;padding:6px 16px;font:21px Georgia}#screening button{background:none;border:0;color:inherit;cursor:pointer;padding:12px;font:16px Arial}#screening video{display:block;width:100%;aspect-ratio:16/9;max-height:calc(94dvh - 60px);background:#101c30}
- .hero-object{mix-blend-mode:normal}.hero .choices{gap:14px}.hero .choices .button{min-height:55px}@media(max-width:680px){.hero #watch{align-self:flex-start;margin:8px 0}}</style></head>
+ .hero-object{mix-blend-mode:normal}.hero .choices{gap:14px}.hero .choices .button{min-height:55px}@media(max-width:680px){.hero #watch{align-self:flex-start;margin:8px 0}}</style><style>body button[id]#watch{padding:5px 14px 5px 6px;gap:9px}#watch img{width:79px;height:46px;object-fit:cover;object-position:center} @media(max-width:480px){body button[id]#watch{gap:7px;font-size:18px}#watch img{width:65px;height:40px}}</style><style>
+#works{touch-action:pan-y pinch-zoom;user-select:none}
+.archive .pager button{display:grid;place-items:center;padding:0;width:50px;height:46px;border:1px solid var(--blue);background:var(--blue);color:white;text-decoration:none;font:30px/1 Arial}
+.archive .pager button:disabled{background:transparent;color:var(--blue);opacity:.55}
+.pager em{font:italic 16px Georgia;color:var(--muted)}.pager span{color:var(--blue);font:18px Georgia}
+.observations{padding:4vw 5%;border-top:1px solid var(--line)}.sequence{display:grid;grid-template-columns:repeat(3,1fr);gap:3vw;margin-top:26px}
+.sequence .media{display:block;cursor:zoom-in;width:100%;padding:0;border:0;background:none;aspect-ratio:1;height:auto;min-height:0}.sequence .media img{display:block;width:100%;height:auto;object-fit:contain}
+.sequence h3{font:normal clamp(24px,2vw,34px) Georgia;color:var(--blue);margin:16px 0 6px}.sequence p{margin:0;font:17px/1.45 Georgia;color:var(--muted)}
+@media(max-width:680px){.archive .pager{gap:8px;flex-wrap:wrap}.pager em{font-size:14px;max-width:84px}.sequence{grid-template-columns:1fr;gap:20px}.sequence article{display:grid;grid-template-columns:38% 1fr;gap:5px 16px;align-content:center}.sequence .media{grid-row:1/3;align-self:center}.sequence h3{margin:0;font-size:21px;align-self:end}.sequence p{font-size:15px}.observations{padding:32px 5%}}
+</style></head>
 <body>
   <div class="grain" aria-hidden="true"></div>
   <div class="cursor-glow" aria-hidden="true"></div>
@@ -61,7 +70,7 @@ html{scrollbar-gutter:stable}#about{overflow-anchor:none}body:has(#about[open]){
         <h1>THIS BOTTLE<br/>WAS TOUCHED<br/>BY SOMEONE</h1>
         <p class="kicker">Hand-painted objects, emotion and authenticity in cafés</p>
         <p>This research explores how hand-painted objects and real encounters in cafés create emotional resonance, place attachment and value in a culture of digital imagery.</p>
-        <div class="choices"><a href="#archive" class="button">Enter the living archive <span>→</span></a><button id="watch" aria-haspopup="dialog"><svg width="28" height="28" viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="14" stroke="currentColor" fill="none"/><path d="M12 9L21 15 12 21Z" fill="currentColor"/></svg>Watch film <small>0:24</small></button></div>
+        <div class="choices"><a href="#archive" class="button">Enter the living archive <span>→</span></a><button id="watch" aria-haspopup="dialog"><img src="three-bottles.webp" alt=""><svg width="28" height="28" viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="14" stroke="currentColor" fill="none"/><path d="M12 9L21 15 12 21Z" fill="currentColor"/></svg>Watch Film <small>0:24</small></button></div>
         <p class="handnote">Each bottle is unique.<br/>Each light was placed by hand.</p>
       </div>
       <div class="hero-object" tabindex="0" aria-label="Glowing hand-painted bottle">
@@ -73,7 +82,7 @@ html{scrollbar-gutter:stable}#about{overflow-anchor:none}body:has(#about[open]){
 
     <section id="archive" class="archive reveal" data-scene="02">
       <div class="section-title">
-        <div><p class="scene-label">SCENE 02 · EVIDENCE WALL</p><h2>Living archive</h2></div>
+        <div><p class="scene-label">SCENE 02 · SELECTED WORKS</p><h2>Living archive</h2></div>
         <nav class="filters" aria-label="Archive filters">
           <button class="active" data-filter="all">All</button>
           <button data-filter="encounter">Encounters</button>
@@ -83,38 +92,20 @@ html{scrollbar-gutter:stable}#about{overflow-anchor:none}body:has(#about[open]){
         </nav>
       </div>
       <div class="gallery-grid">
-        <article class="card" data-type="encounter"><button class="media" aria-label="View Table 03 — Encounter"><img src="frame2.svg" alt="Table 03 — Encounter" /></button><h3>Table 03 — Encounter</h3><p>Curiosity sparked by a handmade trace.</p><small>July 28, 2026 · Café A · 7:14 PM</small></article>
-        <article class="card" data-type="cafe"><button class="media" aria-label="View Café A — Afternoon light"><img src="3.webp" alt="Café A — Afternoon light" /></button><h3>Café A — Afternoon light</h3><p>The place shapes the encounter.</p><small>July 28, 2026 · 4:30 PM</small></article>
-        <article class="card" data-type="object" id="trio"><button class="media" aria-label="View Three Studies on Glass"><img src="three-bottles.webp" alt="Three hand-painted bottles with white, gold and blue flowers" /></button><h3>Three Studies on Glass</h3><p>Three floral motifs on hand-painted glass. Photographic composite.</p><small>Living Archive · Object study</small></article>
-        <article class="card" data-type="object"><button class="media" aria-label="View Glass study"><img src="scene-2.webp" alt="Light on the threaded rim of the glass bottle" /></button><h3>Glass study</h3><p>Light catches the ridges around the mouth of the bottle.</p><small>Living Archive · Object study</small></article>
-        <article class="card" data-type="note"><button class="media" aria-label="View Field note"><img src="note.webp" alt="Field note with the painted bottle, a petal study and three swatches" /></button><h3>Field note</h3><p>A study of the flower, the glass rim and the colours on the bottle.</p><small>July 28, 2026 · 7:30 PM</small><blockquote>“The bottle felt alive — not because it moved, but because someone had spent time with it.”</blockquote></article>
-        <article class="card" data-type="note"><button class="media" aria-label="View Note from the encounter"><img src="moment-5.webp" alt="A botanical sketch in blue and gold" /></button><h3>Note from the encounter</h3><p>A botanical sketch beside a memory of a garden.</p><small>July 28, 2026 · 8:15 PM</small><blockquote>“He said the bottle reminded him of his grandmother’s garden.”</blockquote></article>
-        <article class="card" data-type="cafe"><button class="media" aria-label="View Afterglow moment"><img src="frame8.svg" alt="Afterglow moment" /></button><h3>Afterglow moment</h3><p>Café detail · Light on the leaves.</p><small>July 28, 2026 · 8:20 PM</small></article>
-        <article class="card" data-type="cafe"><button class="media" aria-label="View Return"><img src="frame9.svg" alt="Return" /></button><h3>Return</h3><p>Back to the ordinary, carrying the feeling.</p><small>July 28, 2026 · 8:30 PM</small></article>
+        <article class="card" data-type="encounter"><button class="media" aria-label="View Table 03 — Encounter"><img src="frame2.svg" alt="Table 03 — Encounter" /></button><h3>Table 03 — Encounter</h3><p>Curiosity sparked by a handmade trace.</p><small>July 28, 2026 · Café A</small></article>
+        <article class="card" data-type="cafe"><button class="media" aria-label="View Café A — Afternoon light"><img src="3.webp" alt="Café A — Afternoon light" /></button><h3>Café A — Afternoon light</h3><p>The place shapes the encounter.</p><small>July 28, 2026</small></article>
+        <article class="card" data-type="object" id="trio"><button class="media" aria-label="View Three Painted Bottles"><img src="three-bottles.webp" alt="Three hand-painted bottles with white, gold and blue flowers" /></button><h3>Three Painted Bottles</h3><p>Three floral motifs on hand-painted glass. Photographic composite.</p><small>Living Archive · Painted glass</small></article>
+        <article class="card" data-type="object"><button class="media" aria-label="View The glass rim"><img src="scene-2.webp" alt="Light on the threaded rim of the glass bottle" /></button><h3>The glass rim</h3><p>Light catches the ridges around the mouth of the bottle.</p><small>Living Archive · Painted glass</small></article>
+        <article class="card" data-type="note"><button class="media" aria-label="View Field note"><img src="note.webp" alt="Field note with the painted bottle, a petal sketch and three swatches" /></button><h3>Field note</h3><p>A flower sketch and colour samples from the bottle.</p><small>July 28, 2026</small><blockquote>“The bottle felt alive — not because it moved, but because someone had spent time with it.”</blockquote></article>
+        <article class="card" data-type="note"><button class="media" aria-label="View Note from the encounter"><img src="moment-5.webp" alt="A botanical sketch in blue and gold" /></button><h3>Note from the encounter</h3><p>A botanical sketch beside a memory of a garden.</p><small>July 28, 2026</small><blockquote>“He said the bottle reminded him of his grandmother’s garden.”</blockquote></article>
+        <article class="card" data-type="cafe"><button class="media" aria-label="View Afterglow moment"><img src="frame8.svg" alt="Afterglow moment" /></button><h3>Afterglow moment</h3><p>Café detail · Light on the leaves.</p><small>July 28, 2026</small></article>
+        <article class="card" data-type="cafe"><button class="media" aria-label="View Return"><img src="frame9.svg" alt="Return" /></button><h3>Return</h3><p>Back to the ordinary, carrying the feeling.</p><small>July 28, 2026</small></article>
       </div>
     </section>
 
-    <section class="timeline timeline-room reveal" data-scene="03">
-      <div class="timeline-intro">
-        <div><p class="scene-label">SCENE 03 · THE ENCOUNTER ROOM</p><h2>Encounter timeline</h2></div>
-        <p class="timeline-lead">Select a time to see what happened at Table 03.</p>
-      </div>
-      <nav class="times" aria-label="Encounter times"></nav><div class="timeline-room-shell" aria-live="polite">
-        <aside class="timeline-sticky">
-          <div class="evidence-frame bottle-glow"><img id="timeline-image" src="scene-0.webp" alt="Current encounter evidence"/></div>
-          <div class="evidence-caption"><span id="timeline-time">4:30 PM</span><strong id="timeline-caption">The room waits before the encounter.</strong></div>
-          
-        </aside>
-        <div class="timeline-chapters">
-          <article class="timeline-chapter active" data-image="scene-0.webp" data-time="4:30 PM" data-caption="The room waits before the encounter."><span class="chapter-number">01</span><p class="chapter-kicker">BEFORE ENCOUNTER</p><h3>The setting prepares attention.</h3><p>Light, plants, furniture and quiet social routines create the conditions in which the bottle can first be noticed.</p><button class="clue-button" type="button">Reveal room trace</button><blockquote class="clue">The object does not act alone. Atmosphere is the first participant.</blockquote></article>
-          <article class="timeline-chapter" data-image="scene-1.webp" data-time="7:14 PM" data-caption="A handmade surface interrupts the ordinary."><span class="chapter-number">02</span><p class="chapter-kicker">TOUCH</p><h3>Curiosity becomes contact.</h3><p>A visitor leans closer, notices the brushwork and touches the bottle. The handmade trace becomes physical evidence of another person's labour.</p><button class="clue-button" type="button">Reveal touch trace</button><blockquote class="clue">Imperfection is read as presence rather than error.</blockquote></article>
-          <article class="timeline-chapter" data-image="scene-5.webp" data-time="7:16 PM" data-caption="The encounter becomes an emotional response."><span class="chapter-number">03</span><p class="chapter-kicker">RESPONSE</p><h3>A small pause becomes meaningful.</h3><p>The participant describes the object as warm, personal and alive. Emotion emerges before any formal evaluation of value.</p><button class="clue-button" type="button">Reveal emotional trace</button><blockquote class="clue">The visitor is not only seeing an object. They are inferring care.</blockquote></article>
-          <article class="timeline-chapter" data-image="scene-3.webp" data-time="8:02 PM" data-caption="The feeling remains after the bottle leaves attention."><span class="chapter-number">04</span><p class="chapter-kicker">AFTERGLOW</p><h3>The ordinary room feels slightly changed.</h3><p>Coffee, conversation and movement resume, but the encounter leaves a residue that shapes how the place is remembered.</p><button class="clue-button" type="button">Reveal afterglow</button><blockquote class="clue">Value continues after direct interaction has ended.</blockquote></article>
-          <article class="timeline-chapter" data-image="frame7.svg" data-time="8:15 PM" data-caption="A sentence carries the encounter into the archive."><span class="chapter-number">05</span><p class="chapter-kicker">RETURN</p><h3>The feeling becomes evidence.</h3><p>A field note transforms a fleeting response into material that can be revisited, compared and shared with future participants.</p><button class="clue-button" type="button">Open final trace</button><blockquote class="clue final-clue">“He said the bottle reminded him of his grandmother's garden.”</blockquote></article>
-        </div>
-      </div>
-    </section>
-
+    <section class="observations" data-scene="03">
+    <div class="section-title"><div><p class="scene-label">SCENE 03 · TABLE 03</p><h2>At the café</h2></div></div>
+    <div class="sequence"><article><button class="media" aria-label="Enlarge By the window"><img src="scene-0.webp" alt="Café chairs and plants lit by a large window"></button><h3>By the window</h3><p>Light filters through the leaves and falls across an empty table.</p></article><article><button class="media" aria-label="Enlarge On the glass"><img src="scene-1.webp" alt="Blue petals edged in gold paint on curved glass"></button><h3>On the glass</h3><p>At close range, the gold outline breaks into individual brushstrokes.</p></article><article><button class="media" aria-label="Enlarge Field notes"><img src="scene-4.webp" alt="A pencil and a sprig of leaves on a closed notebook"></button><h3>Field notes</h3><p>One note records a visitor’s memory of his grandmother’s garden.</p></article></div></section>
     <section class="reflection reveal" data-scene="04">
       <div>
         <p class="scene-label">SCENE 04 · THE EXIT NOTE</p>
@@ -148,21 +139,41 @@ window.addEventListener('pointermove', e => {
 const filterButtons = qsa('.filters button');
 const cards = qsa('.card');
 const wall=qs('.gallery-grid'),pager=document.createElement('div');pager.className='pager';pager.hidden=true;wall.before(pager);
-pager.innerHTML='<button type="button">Previous</button><span aria-live="polite"></span><button type="button">Next</button>';
+pager.innerHTML='<button type="button" aria-label="Previous works">←</button><span aria-live="polite"></span><button type="button" aria-label="Next works">→</button>';
+wall.id='works';wall.setAttribute('aria-label','Selected works');wall.tabIndex=0;
+pager.insertAdjacentHTML('beforeend','<em>Swipe or use the arrows</em>');
 let subset=cards,idx=0;const [prev,next]=qsa('button',pager);
 const phone=matchMedia('(max-width:600px)'),tablet=matchMedia('(max-width:980px)');
 function pageSize(){return subset===cards?(phone.matches?1:tablet.matches?2:4):1}
-function paint(animate=true){
+let previousIndex=0;function paint(animate=true){const movingForward=idx>previousIndex;previousIndex=idx;
  const size=pageSize(),pages=Math.ceil(subset.length/size);
  idx=Math.min(idx,pages-1);
  wall.classList.toggle('single',subset!==cards);pager.hidden=pages<2;
- qs('span',pager).textContent=(idx+1)+' / '+pages;prev.disabled=idx===0;next.disabled=idx===pages-1;
+ qs('span',pager).textContent=(idx*size+1)+(size>1?'–'+Math.min(subset.length,(idx+1)*size):'')+' of '+subset.length;prev.disabled=idx===0;next.disabled=idx===pages-1;
  const current=subset.slice(idx*size,(idx+1)*size);
  cards.forEach(card=>card.hidden=!current.includes(card));
  wall.getAnimations().forEach(a=>a.cancel());
- if(animate&&!matchMedia('(prefers-reduced-motion: reduce)').matches)wall.animate([{opacity:.15},{opacity:1}],{duration:580,easing:'ease-in-out'});
+ if(animate&&!matchMedia('(prefers-reduced-motion: reduce)').matches)wall.animate([{opacity:.76,transform:'translateX('+(movingForward?14:-14)+'px)'},{opacity:1,transform:'none'}],{duration:250,easing:'ease-in-out'});
 }
 prev.onclick=()=>{if(idx>0){idx--;paint()}};next.onclick=()=>{if((idx+1)*pageSize()<subset.length){idx++;paint()}};
+let origin,swiped=false;
+wall.addEventListener('pointerdown',e=>{swiped=false;origin=e.isPrimary&&e.button===0?[e.clientX,e.clientY,e.pointerId]:null});
+wall.addEventListener('dragstart',e=>e.preventDefault());
+window.addEventListener('pointercancel',()=>origin=null);
+window.addEventListener('pointerup',e=>{
+ if(!origin||origin[2]!==e.pointerId)return;
+ const dx=e.clientX-origin[0],dy=e.clientY-origin[1];origin=null;
+ if(Math.abs(dx)<40||Math.abs(dx)<1.4*Math.abs(dy))return;
+ swiped=true;(dx<0?next:prev).click()
+});
+wall.addEventListener('click',e=>{if(swiped&&e.detail){e.preventDefault();e.stopPropagation();swiped=false}},true);
+archiveKeys();
+function archiveKeys(){
+ wall.parentElement.addEventListener('keydown',e=>{
+ if(!['ArrowLeft','ArrowRight'].includes(e.key)||pager.hidden||e.target.closest('.filters'))return;
+ e.preventDefault();(e.key==='ArrowRight'?next:prev).click();wall.focus({preventScroll:true})
+ })
+}
 for(const m of [phone,tablet])m.addEventListener('change',()=>{idx=0;paint(false)});
 paint(false);
 filterButtons.forEach(btn=>btn.onclick=()=>{
@@ -174,7 +185,7 @@ const modal=qs('.modal'),modalImg=qs('img',modal),caption=qs('figcaption',modal)
 let opener;
 qsa('.media').forEach(button=>button.onclick=()=>{
  opener=button;
- const card=button.closest('.card');
+ const card=button.closest('article');
  modalImg.src=qs('img',button).src;modalImg.alt=qs('h3',card).textContent;
  caption.textContent=modalImg.alt+' — '+(qs('blockquote',card)||qs('p',card)).textContent;
  modal.classList.add('show');modal.setAttribute('aria-hidden','false');qs('button',modal).focus({preventScroll:true});
@@ -207,27 +218,12 @@ qs('#bio').onclick=()=>{halt();about.showModal()};
 qs('.close',about).onclick=()=>about.close();
 about.onclick=e=>{if(e.target===about)about.close()};
 qs('.secret-button').onclick=()=>qs('.secret-message').classList.toggle('show');
-const stages=qsa('.timeline-chapter'),times=qs('.times'),illustration=qs('#timeline-image');
-function selectStage(i){
- const scene=stages[i];
- stages.forEach((el,j)=>{el.hidden=j!==i;el.classList.toggle('active',i===j);times.children[j].setAttribute('aria-pressed',String(j===i))});
- illustration.src=scene.dataset.image;illustration.alt=scene.dataset.caption;
- qs('#timeline-time').textContent=scene.dataset.time;
- qs('#timeline-caption').textContent=scene.dataset.caption;
- if(!matchMedia('(prefers-reduced-motion: reduce)').matches)qs('.timeline-room-shell').animate([{opacity:.2},{opacity:1}],{duration:600});
-}
-stages.forEach((ch,i)=>{
- const b=document.createElement('button');b.type='button';b.textContent=ch.dataset.time;b.onclick=()=>selectStage(i);times.append(b);
- const reveal=qs('.clue-button',ch),note=qs('blockquote',ch);
- reveal.setAttribute('aria-expanded','false');note.hidden=true;
- reveal.onclick=()=>{note.hidden=!note.hidden;note.classList.toggle('open',!note.hidden);reveal.setAttribute('aria-expanded',String(!note.hidden))};
-});
-selectStage(0);
+
 const bioDialog=document.getElementById('about');
 let savedPosition=0;
 document.getElementById('bio').addEventListener('click',()=>{savedPosition=window.scrollY},true);
 bioDialog.addEventListener('close',()=>{document.getElementById('bio').focus({preventScroll:true});window.scrollTo({top:savedPosition,behavior:'instant'})});
-</script><dialog id="screening" aria-label="Living Archive film"><div>Living Archive<button id="exitFilm">Close ×</button></div><video controls playsinline preload="none" aria-label="Living Archive, a visual study with instrumental music"><source src="Living-Archive.mp4" type="video/mp4"><source src="Living-Archive.webm" type="video/webm"></video></dialog>
+</script><dialog id="screening" aria-label="Living Archive film"><div>Living Archive<button id="exitFilm">Close ×</button></div><video controls playsinline preload="none" aria-label="Living Archive, short film with instrumental music"><source src="Living-Archive.mp4" type="video/mp4"><source src="Living-Archive.webm" type="video/webm"></video></dialog>
 <script>
 (()=>{const d=document.getElementById('screening'),v=d.querySelector('video');
 document.getElementById('watch').onclick=()=>{halt();d.showModal();v.play().catch(()=>{})};
