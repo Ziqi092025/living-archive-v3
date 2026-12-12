@@ -72,6 +72,16 @@ html{scrollbar-gutter:stable}#about{overflow-anchor:none}body:has(#about[open]){
 #motionToggle[hidden],.carousel .sideArrow[hidden]{display:none}
 @media(max-width:980px){#works .card{flex-basis:50%}.carousel{--height:32vw;padding-inline:6vw}}
 @media(max-width:680px){#works .card{flex-basis:100%;padding:0 3vw}.carousel{--height:min(72vw,39svh);padding-inline:8vw;margin-top:12px}.carousel .sideArrow{font-size:25px}.carousel .sideArrow.left{left:2px}.carousel .sideArrow.right{right:2px}#works .card h3{margin-top:12px}}
+</style><style>
+.hours{display:grid;grid-template-columns:repeat(4,1fr);position:relative;margin:22px 0 28px;gap:0}
+.hours:before{content:"";position:absolute;bottom:7px;left:12.5%;right:12.5%;border-bottom:1px solid #bf9a58}
+.hours button{position:relative;background:none;color:#455675;border:none;cursor:pointer;padding:10px 0 24px;font:clamp(15px,2vw,25px) Georgia}
+.hours button:after{content:"";position:absolute;bottom:1px;left:50%;transform:translateX(-50%);width:11px;height:11px;border:1px solid #aa8140;border-radius:50%;background:var(--cream)}
+.hours button[aria-pressed=true]{color:var(--blue);font-weight:bold}.hours button[aria-pressed=true]:after,.hours button:hover:after{background:var(--blue);box-shadow:0 0 0 4px #eee0bc}
+.observations .sequence{display:block;max-width:1000px;margin:auto}
+.sequence article:not([hidden]){display:grid;grid-template-columns:42% 1fr;gap:6%;align-items:center}
+.sequence article[hidden]{display:none}.sequence article .media{grid-row:auto}.sequence h3{font-size:clamp(25px,3vw,41px);margin:0 0 16px}.sequence p{font-size:clamp(17px,1.5vw,21px);line-height:1.55}
+@media(max-width:680px){.sequence article:not([hidden]){grid-template-columns:1fr;gap:20px}.sequence article .media{width:min(100%,35svh);margin:auto}.hours{margin:10px 0 22px}.sequence h3{margin-bottom:8px}}
 </style></head>
 <body>
   <div class="grain" aria-hidden="true"></div>
@@ -121,8 +131,8 @@ html{scrollbar-gutter:stable}#about{overflow-anchor:none}body:has(#about[open]){
     </section>
 
     <section class="observations" data-scene="03">
-    <div class="section-title"><div><p class="scene-label">SCENE 03 · TABLE 03</p><h2>At the café</h2></div></div>
-    <div class="sequence"><article><button class="media" aria-label="Enlarge By the window"><img src="scene-0.webp" alt="Café chairs and plants lit by a large window"></button><h3>By the window</h3><p>Light filters through the leaves and falls across an empty table.</p></article><article><button class="media" aria-label="Enlarge On the glass"><img src="scene-1.webp" alt="Blue petals edged in gold paint on curved glass"></button><h3>On the glass</h3><p>At close range, the gold outline breaks into individual brushstrokes.</p></article><article><button class="media" aria-label="Enlarge Field notes"><img src="scene-4.webp" alt="A pencil and a sprig of leaves on a closed notebook"></button><h3>Field notes</h3><p>One note records a visitor’s memory of his grandmother’s garden.</p></article></div></section>
+    <div class="section-title"><div><p class="scene-label">SCENE 03 · TABLE 03 · JULY 28, 2026</p><h2>At the café</h2></div></div>
+    <nav class="hours" aria-label="Café timeline"><button type="button" aria-pressed="true" aria-controls="moment0">4:30 PM</button><button type="button" aria-pressed="false" aria-controls="moment1">7:30 PM</button><button type="button" aria-pressed="false" aria-controls="moment2">8:02 PM</button><button type="button" aria-pressed="false" aria-controls="moment3">8:15 PM</button></nav><div class="sequence" aria-live="polite"><article id="moment0" ><button class="media" aria-label="Enlarge By the window"><img src="scene-0.webp" alt="Sunlight filtering through café plants onto a table"></button><div><h3>By the window</h3><p>In the afternoon light, the shadows of leaves fall across the café table.</p></div></article><article id="moment1" hidden><button class="media" aria-label="Enlarge A detail from the field notes"><img src="scene-1.webp" alt="Blue petals outlined in gold on the curved glass"></button><div><h3>A detail from the field notes</h3><p>The field notes trace the shape of a petal and the rim of the bottle. Three swatches record the colours of the paint.</p></div></article><article id="moment2" hidden><button class="media" aria-label="Enlarge Afterglow"><img src="scene-3.webp" alt="Two coffee cups casting shadows on the table"></button><div><h3>Afterglow</h3><p>Two cups sit on the table. The light catches their rims, much as it caught the lip of the bottle.</p></div></article><article id="moment3" hidden><button class="media" aria-label="Enlarge A memory of a garden"><img src="scene-4.webp" alt="A sprig and pencil resting on a notebook"></button><div><h3>A memory of a garden</h3><p>“He said the bottle reminded him of his grandmother’s garden.”</p></div></article></div></section>
     <section class="reflection reveal" data-scene="04">
       <div>
         <p class="scene-label">SCENE 04 · THE EXIT NOTE</p>
@@ -137,7 +147,7 @@ html{scrollbar-gutter:stable}#about{overflow-anchor:none}body:has(#about[open]){
 
   <div class="modal" aria-hidden="true" role="dialog" aria-label="Expanded archive item"><figure><img alt="expanded archive item"/><figcaption></figcaption></figure><button aria-label="Close">×</button><a href="./" class="homeLink">Back to map</a><button class="sideArrow left" aria-label="Previous image" type="button">←</button><button class="sideArrow right" aria-label="Next image" type="button">→</button></div>
   <dialog id="about" aria-labelledby="name"><button class="close" aria-label="Close">×</button><div class="profile"><img src="ziqi.webp" loading="lazy" alt="Ziqi Liu"><div><h2 id="name">Ziqi Liu</h2><div class="role"><strong>Teaching Assistant in Marketing</strong><span>The Chinese University of Hong Kong, Shenzhen, China</span></div>
-<p class="label">Research interests</p><ul class="interests"><li>Participatory art and place attachment</li><li>Visual communication, consumer behavior and brand trust</li><li>Authorship and perceived authenticity in design with generative tools</li></ul>
+<p class="label">Research interests</p><ul class="interests"><li>Participatory art and place attachment</li><li>Visual communication, consumer behavior and brand trust</li><li>How people recognize an artist’s hand in a design</li></ul>
 <p class="label">Education</p><p>MSc in Marketing · The University of Hong Kong (Hong Kong SAR, China)</p><p>Bachelor’s degree in Graphic Design · Saint Petersburg State University (Russia)</p></div></div></dialog>
 <script>const qs=(s,p=document)=>p.querySelector(s); const qsa=(s,p=document)=>[...p.querySelectorAll(s)];
 
@@ -232,6 +242,13 @@ requestAnimationFrame(trackGallery);
 document.addEventListener('visibilitychange',()=>schedule());
 new ResizeObserver(()=>{if(animation)finish();sync()}).observe(wall.parentElement);
 const modal=qs('.modal'),modalImg=qs('img',modal),caption=qs('figcaption',modal);
+const hours=qsa('.hours button'),moments=qsa('.sequence article');
+function momentAt(n){
+ hours.forEach((button,i)=>{button.setAttribute('aria-pressed',String(i===n));moments[i].hidden=i!==n});
+ if(!reduce.matches)moments[n].animate([{opacity:.4},{opacity:1}],{duration:400});
+}
+hours.forEach((b,i)=>b.onclick=()=>momentAt(i));
+swipeOn(qs('.sequence'),dir=>momentAt((moments.findIndex(m=>!m.hidden)+dir+moments.length)%moments.length));
 let opener;
 function cycle(dir){
  const group=opener.closest('.sequence')?qsa('.sequence .media'):subset.map(c=>qs('.media',c));
@@ -242,7 +259,7 @@ swipeOn(qs('figure',modal),cycle);
 modal.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')cycle(-1);if(e.key==='ArrowRight')cycle(1)});
 
 qsa('.media').forEach(button=>button.onclick=()=>{
- opener=button;clearTimeout(job);animation?.pause();
+ opener=button;if(button.closest('.sequence'))momentAt(moments.indexOf(button.closest('article')));clearTimeout(job);animation?.pause();
  qsa('.sideArrow',modal).forEach(b=>b.style.display=subset.length<2&&!button.closest('.sequence')?'none':'grid');
  const card=button.closest('article');
  modalImg.src=qs('img',button).src;modalImg.alt=qs('h3',card).textContent;
