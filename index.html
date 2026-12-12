@@ -93,7 +93,7 @@ function travel(j){unfold(null);
  while(n<Math.min(startPath.length,to.length)&&startPath[n].join()==to[n].join())n++;
  const route=startPath.slice(n).reverse().concat(to.slice(n-1)),fork=startPath.length-n;
  const lengths=[0];for(let a=1;a<route.length;a++)lengths.push(lengths[a-1]+Math.hypot(route[a][0]-route[a-1][0],route[a][1]-route[a-1][1]));
- const len=lengths.at(-1),duration=quiet()||!len?0:Math.min(11000,3400+len*6.5);
+ const len=lengths.at(-1),duration=quiet()||!len?0:Math.min(15400,4760+len*9.1);
  const start=performance.now();
  pending=j;
  let ended=false;
