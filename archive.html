@@ -184,7 +184,10 @@ function schedule(wait=3200){
 function slide(dir,auto=false){
  if(subset.length<2)return;
  clearTimeout(job);
- if(animation)finish();
+ if(animation){
+   if(dir>0&&animation.effect.getTiming().duration===3800){finish();schedule(6000);return}
+   finish();
+ }
  clearTimeout(job);
  const width=wall.firstElementChild.getBoundingClientRect().width;
  if(dir<0)wall.prepend(wall.lastElementChild);
@@ -215,7 +218,17 @@ for(const evt of ['pointerup','pointercancel'])window.addEventListener(evt,()=>{
 function controls(){toggle.textContent=playing?'Ⅱ':'▶';toggle.title=playing?'Pause slideshow':'Play slideshow';toggle.setAttribute('aria-label',toggle.title)}
 toggle.onclick=()=>{playing=!playing;controls();if(playing)animation?.play();else animation?.pause();schedule(100)};
 filter(filterButtons[0]);controls();
-new IntersectionObserver(([e])=>{visible=e.isIntersecting&&e.intersectionRatio>=0.15;if(!visible)animation?.pause();else if(playing)animation?.play();schedule(1500)},{threshold:0.15}).observe(wall.parentElement);
+function trackGallery(){
+ const rect=wall.parentElement.getBoundingClientRect();
+ const onScreen=Math.min(innerHeight,rect.bottom)-Math.max(0,rect.top)>Math.min(innerHeight,rect.height)*.18;
+ if(visible===onScreen)return;
+ visible=onScreen;
+ if(!visible)animation?.pause();else if(playing&&!modal.classList.contains('show'))animation?.play();
+ schedule(1400)
+}
+new IntersectionObserver(trackGallery,{threshold:[0,.18,.5]}).observe(wall.parentElement);
+for(const evt of ['scroll','resize','pageshow','load'])window.addEventListener(evt,trackGallery,{passive:true});
+requestAnimationFrame(trackGallery);
 document.addEventListener('visibilitychange',()=>schedule());
 new ResizeObserver(()=>{if(animation)finish();sync()}).observe(wall.parentElement);
 const modal=qs('.modal'),modalImg=qs('img',modal),caption=qs('figcaption',modal);
