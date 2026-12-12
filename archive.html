@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f7f3ec" />
+  <title>This Bottle Was Touched By Someone — Living Archive</title>
+  <style>:root{--cream:#f7f3ec;--ink:#111;--muted:#5f5a52;--blue:#0b3d91;--line:#d8d0c7;--gold:#a87727;--green:#496b3d;--mx:50vw;--my:50vh}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,sans-serif;overflow-x:hidden}.grain{position:fixed;inset:-100%;pointer-events:none;z-index:1000;opacity:.14;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.45'/%3E%3C/svg%3E");animation:grainShift .25s steps(2) infinite}@keyframes grainShift{0%{transform:translate(0,0)}25%{transform:translate(2%,-1%)}50%{transform:translate(-1%,2%)}75%{transform:translate(1%,1%)}}.cursor-glow{position:fixed;left:var(--mx);top:var(--my);width:420px;height:420px;transform:translate(-50%,-50%);pointer-events:none;z-index:1;border-radius:50%;background:radial-gradient(circle,rgba(255,249,220,.35),rgba(11,61,145,.07) 32%,transparent 68%);mix-blend-mode:multiply;transition:width .25s,height .25s,opacity .25s}.topbar{position:sticky;top:0;z-index:50;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #c8c0b7;background:rgba(247,243,236,.82);backdrop-filter:blur(14px);padding:18px 36px;font:11px ui-monospace,monospace;letter-spacing:.08em}.scene-label{font:11px ui-monospace,monospace!important;letter-spacing:.16em;color:var(--blue)!important;text-transform:uppercase;margin:0 0 16px!important}.hero{min-height:92vh;display:grid;grid-template-columns:1.05fr .9fr .9fr;gap:36px;align-items:center;padding:44px 40px 20px;position:relative;z-index:2}.hero h1{font-family:Georgia,serif;font-size:clamp(48px,6vw,84px);line-height:.98;font-weight:400;letter-spacing:-.045em;margin:0}.kicker{font-size:22px;line-height:1.35;max-width:420px}.hero p:not(.kicker):not(.scene-label){max-width:430px;line-height:1.65;color:var(--muted)}.button{display:inline-flex;gap:24px;align-items:center;margin:20px 0 34px;background:var(--blue);color:white;text-decoration:none;border:0;padding:18px 26px;font-family:Georgia,serif;font-size:18px;box-shadow:0 10px 30px rgba(12,61,145,.18);cursor:pointer;transition:transform .25s,box-shadow .25s}.button:hover{box-shadow:0 18px 42px rgba(12,61,145,.3)}.handnote{font-family:"Bradley Hand ITC",cursive!important;color:var(--blue)!important;transform:rotate(-5deg);margin-left:58px}.hero-object{position:relative;will-change:transform}.hero-object img{width:100%;filter:drop-shadow(0 28px 38px rgba(0,0,0,.16));position:relative;z-index:2}.bottle-glow::before{content:"";position:absolute;inset:8% 5%;border-radius:48%;background:radial-gradient(circle,rgba(255,244,167,.88),rgba(255,210,80,.24) 40%,transparent 72%);filter:blur(30px);animation:pulseGlow 2.8s ease-in-out infinite;z-index:0}.reflection-image{position:relative}.reflection-image img{position:relative;z-index:2}@keyframes pulseGlow{50%{transform:scale(1.08);opacity:.65}}.object-hint{position:absolute;bottom:7%;right:2%;z-index:4;background:rgba(247,243,236,.9);border:1px solid var(--line);padding:7px 10px;font:10px ui-monospace,monospace;letter-spacing:.12em;opacity:0;transform:translateY(10px);transition:.3s}.hero-object:hover .object-hint{opacity:1;transform:none}.hero-map img{width:100%;opacity:.95}.floating{animation:float 5s ease-in-out infinite}@keyframes float{50%{transform:translateY(-16px)}}section{padding:80px 40px;position:relative;z-index:2}.section-title{display:flex;align-items:end;gap:90px;margin-bottom:34px}.section-title h2,.timeline h2,.reflection h2{font-family:Georgia,serif;font-size:42px;font-weight:400;margin:0}.section-title h2::after,.timeline h2::after,.reflection h2::after{content:"";display:block;width:70px;height:2px;background:var(--blue);margin-top:12px}.filters{display:flex;gap:35px}.filters button{border:0;background:none;font:16px Georgia,serif;cursor:pointer;color:#3c3935;padding:8px 0;position:relative}.filters button::after{content:"";position:absolute;left:0;right:100%;bottom:0;height:2px;background:var(--blue);transition:.35s}.filters button:hover::after,.filters button.active::after{right:0}.filters button.active{color:var(--blue)}.gallery-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:28px;align-items:start}.card{cursor:pointer;transition:opacity .45s,transform .45s;transform-origin:center;will-change:transform}.card .media,.note-flipper{position:relative;overflow:hidden;border-radius:6px;box-shadow:0 18px 35px rgba(0,0,0,.08);transform-style:preserve-3d}.card img{width:100%;height:250px;object-fit:cover;display:block;transition:transform .65s cubic-bezier(.2,.7,.2,1),filter .65s}.card.tall img{height:390px}.card.wide{grid-column:span 2}.card.wide img{height:230px}.card:hover img{transform:scale(1.055);filter:brightness(.72)}.hover-copy{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;padding:20px;color:white;background:linear-gradient(transparent 35%,rgba(0,0,0,.78));opacity:0;transform:translateY(12px);transition:.4s}.card:hover .hover-copy,.card:focus-within .hover-copy{opacity:1;transform:none}.hover-copy span{font:9px ui-monospace,monospace;letter-spacing:.2em}.hover-copy strong{font:22px Georgia,serif;font-weight:400;margin-top:5px}.card h3{font-family:Georgia,serif;font-size:20px;font-weight:400;margin:16px 0 8px}.card p{margin:0;color:var(--muted);line-height:1.5}.card small{display:block;margin-top:8px;color:#6b655e}.card.hide{opacity:0;transform:scale(.92);pointer-events:none;position:absolute}.note-flipper{height:250px;transition:transform .8s cubic-bezier(.2,.8,.2,1)}.wide .note-flipper{height:230px}.note-card.flipped .note-flipper{transform:rotateY(180deg)}.note-face{position:absolute;inset:0;backface-visibility:hidden}.note-front img{height:100%}.note-back{transform:rotateY(180deg);display:flex;flex-direction:column;justify-content:center;padding:34px;background:#eee5d5;border:1px solid #cbbda5}.note-back p{font:clamp(18px,2vw,28px)/1.45 Georgia,serif;color:#222}.timeline{padding-top:50px}.timeline-shell{position:relative;margin-top:44px}.timeline-progress{height:2px;background:#c9c0b3;position:absolute;top:31px;left:28px;right:28px;overflow:hidden}.timeline-progress span{display:block;height:100%;width:0;background:var(--blue);transition:width .12s linear}.steps{position:relative;display:grid;grid-template-columns:repeat(5,1fr);gap:24px}.step{background:var(--cream);padding-right:12px;opacity:.28;transform:translateY(26px);transition:.5s}.step.active{opacity:1;transform:none}.steps span{display:inline-grid;place-items:center;width:58px;height:58px;border-radius:50%;background:var(--blue);color:white;border:4px solid var(--cream);font-family:Georgia,serif}.steps div:nth-child(2) span{background:var(--green)}.steps div:nth-child(3) span{background:var(--gold)}.steps div:nth-child(5) span{background:#333}.steps h3{font-family:Georgia,serif;font-size:24px;font-weight:400}.steps p{line-height:1.55;color:var(--muted)}.reflection{display:grid;grid-template-columns:.75fr 1fr;gap:70px;align-items:center}.reflection img{width:100%;max-height:560px;object-fit:cover;border-radius:8px}.reflection p{font-size:20px;line-height:1.75;color:var(--muted);max-width:760px}.secret-message{font:26px/1.5 Georgia,serif;color:var(--blue);border-left:2px solid var(--blue);padding-left:22px;max-width:600px;opacity:0;transform:translateY(16px);max-height:0;overflow:hidden;transition:.6s}.secret-message.show{opacity:1;transform:none;max-height:220px}.reveal{opacity:0;transform:translateY(36px);transition:opacity .85s ease,transform .85s ease}.reveal.visible{opacity:1;transform:none}.modal{position:fixed;inset:0;background:rgba(16,14,12,.88);display:none;place-items:center;z-index:99;padding:5vw;backdrop-filter:blur(10px)}.modal.show{display:grid;animation:modalIn .35s ease}@keyframes modalIn{from{opacity:0}to{opacity:1}}.modal figure{margin:0;max-width:min(1100px,90vw)}.modal img{max-width:100%;max-height:76vh;border-radius:8px;box-shadow:0 30px 80px rgba(0,0,0,.38)}.modal figcaption{color:white;font:18px Georgia,serif;margin-top:14px;text-align:center}.modal button{position:absolute;top:30px;right:36px;border:0;background:white;width:44px;height:44px;border-radius:50%;font-size:30px;cursor:pointer}.magnetic{will-change:transform}@media(max-width:980px){.cursor-glow{display:none}.hero{grid-template-columns:1fr}.hero-map{display:none}.gallery-grid{grid-template-columns:1fr 1fr}.card.wide{grid-column:span 1}.steps{grid-template-columns:1fr}.timeline-progress{display:none}.reflection{grid-template-columns:1fr}.section-title{display:block}.filters{flex-wrap:wrap;margin-top:20px}.card.hide{display:none}.step{opacity:1;transform:none}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+.timeline-room{padding-top:70px}.timeline-intro{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:end;margin-bottom:50px}.timeline-lead{font:20px/1.6 Georgia,serif;color:var(--muted);max-width:620px}.timeline-room-shell{display:grid;grid-template-columns:minmax(340px,.9fr) 1.1fr;gap:8vw;align-items:start}.timeline-sticky{position:sticky;top:105px}.evidence-frame{position:relative;min-height:520px;display:grid;place-items:center;border:1px solid var(--line);background:#171513;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.14)}.evidence-frame img{width:100%;height:520px;object-fit:cover;position:relative;z-index:2;transition:opacity .35s,transform .8s cubic-bezier(.2,.8,.2,1)}.evidence-frame.changing img{opacity:.15;transform:scale(1.08)}.evidence-caption{display:grid;grid-template-columns:110px 1fr;gap:18px;padding:20px 0;border-bottom:1px solid var(--line)}.evidence-caption span{font:11px ui-monospace,monospace;color:var(--blue)}.evidence-caption strong{font:20px/1.35 Georgia,serif;font-weight:400}.room-code{display:flex;gap:8px;margin-top:20px}.room-code span{display:grid;place-items:center;width:31px;height:36px;border:1px solid #bcb3a8;font:12px ui-monospace,monospace;background:rgba(255,255,255,.25);transition:.4s}.timeline-chapter{min-height:78vh;padding:14vh 0 12vh;border-top:1px solid var(--line);opacity:.25;transform:translateX(38px);transition:.55s}.timeline-chapter.active{opacity:1;transform:none}.chapter-number{display:inline-grid;place-items:center;width:58px;height:58px;border-radius:50%;background:var(--blue);color:white;font:20px Georgia,serif;box-shadow:0 0 0 8px var(--cream),0 0 0 9px var(--line)}.timeline-chapter:nth-child(2) .chapter-number{background:var(--green)}.timeline-chapter:nth-child(3) .chapter-number{background:var(--gold)}.timeline-chapter:nth-child(5) .chapter-number{background:#333}.chapter-kicker{font:10px ui-monospace,monospace;letter-spacing:.18em;color:var(--blue);margin:34px 0 12px}.timeline-chapter h3{font:42px/1.08 Georgia,serif;font-weight:400;margin:0 0 24px;max-width:650px}.timeline-chapter>p:not(.chapter-kicker){font-size:18px;line-height:1.75;color:var(--muted);max-width:690px}.clue-button{border:0;border-bottom:1px solid var(--blue);background:transparent;color:var(--blue);font:14px Georgia,serif;padding:8px 0;cursor:pointer;margin-top:18px}.clue{font:24px/1.5 Georgia,serif;color:var(--blue);border-left:2px solid var(--blue);padding:0 0 0 20px;opacity:0;transform:translateY(14px);max-height:0;overflow:hidden;transition:.55s}.clue.open{opacity:1;transform:none;max-height:240px;margin-top:30px}.final-clue{font-family:"Bradley Hand ITC",cursive;transform:rotate(-2deg) translateY(14px)}.final-clue.open{transform:rotate(-2deg)}@media(max-width:980px){.timeline-intro,.timeline-room-shell{grid-template-columns:1fr}.timeline-sticky{position:relative;top:0}.timeline-chapter{min-height:auto;padding:80px 0;opacity:1;transform:none}.evidence-frame,.evidence-frame img{min-height:400px;height:400px}}
+[hidden]{display:none!important}.gallery-grid.single{display:block;min-height:65vh}.single .card{margin:auto;max-width:640px}.single .card img{height:clamp(230px,46vh,460px);object-fit:contain}.pager{display:flex;justify-content:center;align-items:center;gap:24px;margin:18px auto}.pager button,.return{font:17px Georgia;color:var(--blue);padding:10px;background:none;border:0;text-decoration:underline;text-underline-offset:4px;cursor:pointer}.pager button:disabled{opacity:.45;cursor:default}.return{display:inline-block}#archive{scroll-margin-top:78px}.topbar{gap:12px}.archive.reveal{opacity:1;transform:none}.archive .filters{flex-wrap:wrap;gap:10px 22px}.gallery-grid .card{position:relative}
+@media(max-width:680px){.topbar{position:static;padding:14px;flex-wrap:wrap}#archive{padding:28px 5%;scroll-margin-top:0}.pager{gap:10px}.gallery-grid{grid-template-columns:1fr}.return{font-size:15px}}
+html{scroll-behavior:auto}body{--blue:#234e83;--cream:#fcfaf3;--ink:#18385f;--muted:#3d5064;--line:#c9d1d2}
+.topbar{background:#fcfaf3f5}.hero{grid-template-columns:1.37fr .92fr .74fr;padding:4vw 5%;gap:3vw;min-height:calc(100svh - 80px)}.hero h1{font-size:clamp(46px,5.3vw,102px);line-height:1.02}.hero .kicker{font:italic clamp(21px,1.85vw,33px)/1.35 Georgia;color:var(--blue)}.hero-object img{display:block;max-height:73svh;object-fit:contain;filter:none}.hero-object,.hero-map{mix-blend-mode:multiply}.hero .button{box-shadow:none;margin:15px 0}.handnote{margin:16px 0 0;transform:none;font:italic 19px Georgia!important}
+@media(prefers-reduced-motion:no-preference){.hero{animation:arrival 1.3s ease both}@keyframes arrival{from{opacity:0}to{opacity:1}}}
+#archive{outline:0}.archive,.timeline,.reflection{padding:6vw 5%}.gallery-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:50px 3vw}.gallery-grid .card{cursor:default;min-width:0;will-change:auto;transition:none}.card .media{display:block;width:100%;padding:0;border:0;cursor:zoom-in;background:transparent;box-shadow:none;border-radius:0;transform:none}.gallery-grid .card .media img,.gallery-grid.single .card .media img,.card:hover .media img{display:block;width:100%;height:auto;max-height:none;object-fit:contain;filter:none;transform:none;transition:none}.card h3{font-size:24px}.card blockquote{margin:18px 0 0;border-left:2px solid #c3995f;padding-left:18px;font:italic 19px/1.45 Georgia;color:var(--blue)}
+.gallery-grid.single{min-height:0}.gallery-grid.single .card{max-width:760px}.gallery-grid.single .card:is([data-type="encounter"],[data-type="note"]){max-width:530px}.gallery-grid.single .card .media{max-width:100%;margin:auto}
+.section-title{justify-content:space-between;gap:22px;flex-wrap:wrap}.filters button{font-size:18px}.modal{padding:60px 5vw 25px;overflow:auto}.modal figure{width:min(88vw,1120px)}.modal img{display:block;width:100%;height:auto;max-height:70dvh;object-fit:contain;border-radius:0;box-shadow:none}.modal button{top:10px;right:12px}.modal figcaption{line-height:1.5}body:has(.modal.show){overflow:hidden}
+.evidence-frame,.evidence-frame img,.reflection .reflection-image img{min-height:0;height:auto;max-height:none;width:100%;object-fit:contain;border:0;box-shadow:none;border-radius:0;background:transparent}.evidence-frame.changing img{transform:none}.evidence-frame:before{display:none}.timeline-chapter{transform:none;opacity:.72}.timeline-chapter.active{opacity:1}
+@media(max-width:980px){.hero{grid-template-columns:1.2fr 1fr}.gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero h1{font-size:6.1vw}.timeline-chapter{opacity:1}.timeline-room-shell{display:block}.timeline-sticky{display:none}.mobile-evidence{display:block;width:100%;height:auto;margin:20px auto}.timeline-chapter h3{font-size:32px}.timeline-intro{gap:15px}}
+@media(min-width:981px){.mobile-evidence{display:none}}
+@media(max-width:680px){.hero{display:flex;flex-direction:column;align-items:stretch;padding:36px 6vw}.hero h1{font-size:11.4vw}.hero-object img{height:47svh}.gallery-grid{grid-template-columns:1fr;gap:42px}.archive,.timeline,.reflection{padding:52px 6%}.scene-label{line-height:1.65!important}.timeline-chapter{padding:40px 0}.clue.open{max-height:none}.section-title h2,.timeline h2,.reflection h2{font-size:36px}.topbar span:first-of-type{order:3}.hero .button{font-size:17px}}
+ .pager[hidden]{display:none!important}.archive{overflow-anchor:none}.gallery-grid.single .card:has(img[src^="frame"]){max-width:480px}.gallery-grid.single .card:has(img[src="frame8.svg"]),.gallery-grid.single .card:has(img[src="frame9.svg"]){max-width:420px}.modal img[src^="frame"]{max-width:min(86vw,620px);margin:auto;height:auto}.modal img[src="frame8.svg"],.modal img[src="frame9.svg"]{max-width:min(86vw,520px)}.card .media:focus-visible{outline:2px solid var(--blue);outline-offset:5px}.hero .hero-object img{animation:none;transform:none}.gallery-grid .card img{border-radius:0}.timeline-sticky .evidence-frame img[src^="frame"]{max-width:450px} .modal figcaption{max-width:48ch;margin:18px auto 0}
+@media(max-width:680px){.hero-copy{display:contents}.hero-object{order:1}.hero-object img{height:37svh}.hero-copy p:not(.scene-label):not(.kicker),.hero .button{order:2}.hero .button{align-self:start}.hero .kicker{margin:10px 0}.hero .handnote{margin:0}}  .topbar{position:sticky;top:0;z-index:60;padding:14px 4%;gap:16px;background:#fcfaf3f7}.returnNav,.endNav{display:flex;gap:22px;align-items:center;flex-shrink:0}.endNav{padding:28px 5%;border-top:1px solid var(--line)}.homeLink,.coverLink{font:16px/1.3 Georgia,serif;letter-spacing:0;text-decoration:none}.homeLink{background:#234e83;color:white;padding:11px 16px;display:inline-flex;gap:9px;align-items:center}.homeLink:before{content:"";width:15px;height:15px;background:linear-gradient(90deg,transparent 29%,currentColor 29% 36%,transparent 36% 64%,currentColor 64% 71%,transparent 71%);border:1px solid;clip-path:polygon(0 12%,33% 0,67% 12%,100% 0,100% 88%,67% 100%,33% 88%,0 100%)}.homeLink:hover{background:#173a63}.coverLink{color:#234e83;padding:10px 0;text-decoration:underline;text-underline-offset:5px}#cover{outline:none}.modal .homeLink{position:absolute;top:12px;left:4%}.modal{z-index:100}.topbar span:first-of-type{text-align:center}.topbar span:last-of-type{white-space:nowrap}
+@media(max-width:960px){.topbar span:first-of-type{display:none}.topbar{padding:10px 4%}.returnNav{gap:18px}}
+@media(max-width:620px){.topbar span:last-of-type{display:none}.returnNav,.endNav{justify-content:space-between;width:100%;gap:6px}.homeLink,.coverLink{font-size:15px}.homeLink{padding:11px 12px}.topbar{flex-wrap:nowrap;gap:0}#archive{scroll-margin-top:64px}}
+</style>
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <header class="topbar"><nav class="returnNav"><a class="homeLink" href="./">Back to map</a><a class="coverLink" href="#cover">Back to project cover</a></nav>
+    <span>A PARTICIPATORY ARTISTIC RESEARCH PROJECT BY ZIQI LIU</span>
+    <span>AUGUST 1, 2026</span>
+  </header>
+
+  <main>
+    <section id="cover" class="hero" tabindex="-1" data-scene="01">
+      <div class="hero-copy">
+        <p class="scene-label">SCENE 01 · THE OBJECT</p>
+        <h1>THIS BOTTLE<br/>WAS TOUCHED<br/>BY SOMEONE</h1>
+        <p class="kicker">Hand-painted traces, emotion and authenticity in the AI-mediated café</p>
+        <p>This research explores how hand-painted objects and real encounters in cafés create emotional resonance, place attachment and value in contrast to AI-generated visual culture.</p>
+        <a href="#archive" class="button">Enter the living archive <span>→</span></a>
+        <p class="handnote">Each bottle is unique.<br/>Each light was placed by hand.</p>
+      </div>
+      <div class="hero-object bottle-glow" tabindex="0" aria-label="Glowing hand-painted bottle">
+        <img src="art-22766.webp" alt="Hand-painted glowing bottle" />
+        <span class="object-hint">Move closer</span>
+      </div>
+      <div class="hero-map parallax-layer"><img src="art-15358.webp" alt="Field map" /></div>
+    </section>
+
+    <section id="archive" class="archive reveal" data-scene="02">
+      <div class="section-title">
+        <div><p class="scene-label">SCENE 02 · EVIDENCE WALL</p><h2>Living archive</h2></div>
+        <nav class="filters" aria-label="Archive filters">
+          <button class="active" data-filter="all">All</button>
+          <button data-filter="encounter">Encounters</button>
+          <button data-filter="object">Objects</button>
+          <button data-filter="cafe">Cafés</button>
+          <button data-filter="note">Notes</button>
+        </nav>
+      </div>
+      <div class="gallery-grid">
+        <article class="card" data-type="encounter"><button class="media" aria-label="View Table 03 — Encounter"><img src="frame2.svg" alt="Table 03 — Encounter" /></button><h3>Table 03 — Encounter</h3><p>Curiosity sparked by a handmade trace.</p><small>July 28, 2026 · Café A · 7:14 PM</small></article>
+        <article class="card" data-type="cafe"><button class="media" aria-label="View Café A — Afternoon light"><img src="3.webp" alt="Café A — Afternoon light" /></button><h3>Café A — Afternoon light</h3><p>The place shapes the encounter.</p><small>July 28, 2026 · 4:30 PM</small></article>
+        <article class="card" data-type="object"><button class="media" aria-label="View Table 03 — Response"><img src="study.webp" alt="Table 03 — Response" /></button><h3>Table 03 — Response</h3><p>A moment of connection.</p><small>July 28, 2026 · 7:16 PM</small></article>
+        <article class="card" data-type="note"><button class="media" aria-label="View Field note"><img src="frame5.svg" alt="Field note" /></button><h3>Field note</h3><p>Sketching the memory while it is still warm.</p><small>July 28, 2026 · 7:30 PM</small><blockquote>“The bottle felt alive — not because it moved, but because someone had spent time with it.”</blockquote></article>
+        <article class="card" data-type="object"><button class="media" aria-label="View Table 03 — Afterglow"><img src="6.webp" alt="Table 03 — Afterglow" /></button><h3>Table 03 — Afterglow</h3><p>Light that stays with me.</p><small>July 28, 2026 · 8:02 PM</small></article>
+        <article class="card" data-type="note"><button class="media" aria-label="View Note from the encounter"><img src="frame7.svg" alt="Note from the encounter" /></button><h3>Note from the encounter</h3><p>A sentence carried home.</p><small>July 28, 2026 · 8:15 PM</small><blockquote>“He said the bottle reminded him of his grandmother’s garden.”</blockquote></article>
+        <article class="card" data-type="cafe"><button class="media" aria-label="View Afterglow moment"><img src="frame8.svg" alt="Afterglow moment" /></button><h3>Afterglow moment</h3><p>Café detail · Light on the leaves.</p><small>July 28, 2026 · 8:20 PM</small></article>
+        <article class="card" data-type="cafe"><button class="media" aria-label="View Return"><img src="frame9.svg" alt="Return" /></button><h3>Return</h3><p>Back to the ordinary, carrying the feeling.</p><small>July 28, 2026 · 8:30 PM</small></article>
+      </div>
+    </section>
+
+    <section class="timeline timeline-room reveal" data-scene="03">
+      <div class="timeline-intro">
+        <div><p class="scene-label">SCENE 03 · THE ENCOUNTER ROOM</p><h2>Encounter timeline</h2></div>
+        <p class="timeline-lead">Scroll through the sequence. Each stage unlocks a trace left by the visitor, the object, or the room.</p>
+      </div>
+      <div class="timeline-room-shell">
+        <aside class="timeline-sticky">
+          <div class="evidence-frame bottle-glow"><img id="timeline-image" src="3.webp" alt="Current encounter evidence"/></div>
+          <div class="evidence-caption"><span id="timeline-time">4:30 PM</span><strong id="timeline-caption">The room waits before the encounter.</strong></div>
+          <div class="room-code" aria-label="Archive code"><span>0</span><span>3</span><span>—</span><span>T</span><span>R</span><span>A</span><span>C</span><span>E</span></div>
+        </aside>
+        <div class="timeline-chapters">
+          <article class="timeline-chapter active" data-image="3.webp" data-time="4:30 PM" data-caption="The room waits before the encounter."><span class="chapter-number">01</span><p class="chapter-kicker">BEFORE ENCOUNTER</p><h3>The setting prepares attention.</h3><p>Light, plants, furniture and quiet social routines create the conditions in which the bottle can first be noticed.</p><button class="clue-button" type="button">Reveal room trace</button><blockquote class="clue">The object does not act alone. Atmosphere is the first participant.</blockquote></article>
+          <article class="timeline-chapter" data-image="frame2.svg" data-time="7:14 PM" data-caption="A handmade surface interrupts the ordinary."><span class="chapter-number">02</span><p class="chapter-kicker">TOUCH</p><h3>Curiosity becomes contact.</h3><p>A visitor leans closer, notices the brushwork and touches the bottle. The handmade trace becomes physical evidence of another person's labour.</p><button class="clue-button" type="button">Reveal touch trace</button><blockquote class="clue">Imperfection is read as presence rather than error.</blockquote></article>
+          <article class="timeline-chapter" data-image="study.webp" data-time="7:16 PM" data-caption="The encounter becomes an emotional response."><span class="chapter-number">03</span><p class="chapter-kicker">RESPONSE</p><h3>A small pause becomes meaningful.</h3><p>The participant describes the object as warm, personal and alive. Emotion emerges before any formal evaluation of value.</p><button class="clue-button" type="button">Reveal emotional trace</button><blockquote class="clue">The visitor is not only seeing an object. They are inferring care.</blockquote></article>
+          <article class="timeline-chapter" data-image="frame9.svg" data-time="8:02 PM" data-caption="The feeling remains after the bottle leaves attention."><span class="chapter-number">04</span><p class="chapter-kicker">AFTERGLOW</p><h3>The ordinary room feels slightly changed.</h3><p>Coffee, conversation and movement resume, but the encounter leaves a residue that shapes how the place is remembered.</p><button class="clue-button" type="button">Reveal afterglow</button><blockquote class="clue">Value continues after direct interaction has ended.</blockquote></article>
+          <article class="timeline-chapter" data-image="frame7.svg" data-time="8:15 PM" data-caption="A sentence carries the encounter into the archive."><span class="chapter-number">05</span><p class="chapter-kicker">RETURN</p><h3>The feeling becomes evidence.</h3><p>A field note transforms a fleeting response into material that can be revisited, compared and shared with future participants.</p><button class="clue-button" type="button">Open final trace</button><blockquote class="clue final-clue">“He said the bottle reminded him of his grandmother's garden.”</blockquote></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="reflection reveal" data-scene="04">
+      <div class="reflection-image bottle-glow"><img src="6.webp" alt="Afterglow bottle" /></div>
+      <div>
+        <p class="scene-label">SCENE 04 · THE EXIT NOTE</p>
+        <h2>What the archive suggests</h2>
+        <p>A small object can become a research instrument when it gathers attention, emotion and social meaning over time.</p>
+        <p>The next step is to expand the archive across more cafés and compare hand-painted presence with AI-generated visual culture.</p>
+        <button class="button magnetic secret-button" type="button">Reveal the final trace <span>↗</span></button>
+        <blockquote class="secret-message">The archive is not complete until another person adds a memory.</blockquote>
+      </div>
+    </section>
+  <footer class="endNav"><a class="homeLink" href="./">Back to map</a><a class="coverLink" href="#cover">Back to project cover</a></footer></main>
+
+  <div class="modal" aria-hidden="true" role="dialog" aria-label="Expanded archive item"><figure><img alt="expanded archive item"/><figcaption></figcaption></figure><button aria-label="Close">×</button><a href="./" class="homeLink">Back to map</a></div>
+  <script>const qs=(s,p=document)=>p.querySelector(s); const qsa=(s,p=document)=>[...p.querySelectorAll(s)];
+
+const observer = new IntersectionObserver(entries => entries.forEach(e => {
+  if(e.isIntersecting){ e.target.classList.add('visible'); observer.unobserve(e.target); }
+}), {threshold:.01});
+qsa('.reveal').forEach(el => observer.observe(el));
+
+// Cursor spotlight + subtle escape-room atmosphere.
+window.addEventListener('pointermove', e => {
+  document.documentElement.style.setProperty('--mx', `${e.clientX}px`);
+  document.documentElement.style.setProperty('--my', `${e.clientY}px`);
+});
+
+// Archive filters with a soft re-layout.
+const filterButtons = qsa('.filters button');
+const cards = qsa('.card');
+const wall=qs('.gallery-grid'),pager=document.createElement('div');pager.className='pager';pager.hidden=true;wall.before(pager);
+pager.innerHTML='<button type="button">Previous</button><span aria-live="polite"></span><button type="button">Next</button>';
+let subset=cards,idx=0;const [prev,next]=qsa('button',pager);
+function paint(){
+ const all=subset===cards;
+ wall.classList.toggle('single',!all);pager.hidden=all||subset.length<2;
+ qs('span',pager).textContent=(idx+1)+' / '+subset.length;prev.disabled=idx===0;next.disabled=idx===subset.length-1;
+ cards.forEach(card=>{card.hidden=!all&&card!==subset[idx];card.style.transform=''});
+ wall.getAnimations().forEach(a=>a.cancel());
+ if(!matchMedia('(prefers-reduced-motion: reduce)').matches)wall.animate([{opacity:0},{opacity:1}],{duration:1050,easing:'ease-in-out'});
+}
+prev.onclick=()=>{if(idx>0){idx--;paint()}};next.onclick=()=>{if(idx<subset.length-1){idx++;paint()}};
+filterButtons.forEach(btn=>btn.onclick=()=>{
+ if(btn.classList.contains('active'))return;
+ filterButtons.forEach(b=>{b.classList.toggle('active',b===btn);b.setAttribute('aria-pressed',String(b===btn))});
+ subset=btn.dataset.filter==='all'?cards:cards.filter(c=>c.dataset.type===btn.dataset.filter);idx=0;paint()
+});
+const modal=qs('.modal'),modalImg=qs('img',modal),caption=qs('figcaption',modal);
+let opener;
+qsa('.media').forEach(button=>button.onclick=()=>{
+ opener=button;
+ const card=button.closest('.card');
+ modalImg.src=qs('img',button).src;modalImg.alt=qs('h3',card).textContent;
+ caption.textContent=modalImg.alt+' — '+(qs('blockquote',card)||qs('p',card)).textContent;
+ modal.classList.add('show');modal.setAttribute('aria-hidden','false');qs('button',modal).focus({preventScroll:true});
+});
+function closeModal(){if(!modal.classList.contains('show'))return;modal.classList.remove('show');modal.setAttribute('aria-hidden','true');opener.focus({preventScroll:true})}
+qs('button',modal).onclick=closeModal;modal.onclick=e=>{if(e.target===modal)closeModal()};
+window.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
+const enter=qs('.hero a'),cover=qs('#cover'),archive=qs('#archive');
+let anim;history.scrollRestoration='manual';
+function halt(){cancelAnimationFrame(anim)}
+function navigateScene(toArchive,animate=true){
+ halt();closeModal();
+ const top=window.scrollY,target=toArchive?archive:cover;
+ const end=toArchive?Math.max(0,top+archive.getBoundingClientRect().top-qs('.topbar').offsetHeight):0;
+ const start=performance.now(),ms=animate&&!matchMedia('(prefers-reduced-motion: reduce)').matches?(toArchive?1850:620):0;
+ function step(t){
+ const f=ms?Math.max(0,Math.min(1,(t-start)/ms)):1;
+ window.scrollTo(0,top+(end-top)*(1-Math.cos(Math.PI*f))/2);
+ if(f<1)anim=requestAnimationFrame(step);
+ else{target.tabIndex=-1;target.focus({preventScroll:true})}
+ }
+ anim=requestAnimationFrame(step)
+}
+for(const action of ['wheel','touchstart','pagehide'])window.addEventListener(action,halt,{passive:true});
+enter.onclick=e=>{e.preventDefault();if(location.hash!=='#archive')history.pushState({scene:2},'','#archive');navigateScene(true)};
+qsa('.coverLink').forEach(a=>a.onclick=e=>{e.preventDefault();history.replaceState({scene:1},'',location.pathname+location.search);navigateScene(false)});
+window.addEventListener('popstate',()=>navigateScene(location.hash==='#archive',false));
+// Timeline unfolds according to scroll progress through the section.
+const timeline=qs('.timeline'); const progress=qs('.timeline-progress span'); const steps=qsa('.step');
+function updateTimeline(){
+  if(!timeline) return; const r=timeline.getBoundingClientRect();
+  const start=window.innerHeight*.75, end=-r.height*.15;
+  const p=Math.max(0,Math.min(1,(start-r.top)/(start-end)));
+  if(progress) progress.style.width=`${p*100}%`;
+  steps.forEach((s,i)=>s.classList.toggle('active',p >= i/(steps.length-.2)));
+}
+window.addEventListener('scroll',updateTimeline,{passive:true}); updateTimeline();
+
+// Magnetic buttons.
+qsa('.magnetic').forEach(el=>{
+  el.addEventListener('pointermove',e=>{const r=el.getBoundingClientRect();el.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.12}px,${(e.clientY-r.top-r.height/2)*.12}px)`});
+  el.addEventListener('pointerleave',()=>el.style.transform='');
+});
+
+qs('.secret-button')?.addEventListener('click',()=>qs('.secret-message').classList.toggle('show'));
+// Expanded encounter-room sequence.
+const chapters=qsa('.timeline-chapter');
+const timelineImage=qs('#timeline-image'); const timelineTime=qs('#timeline-time'); const timelineCaption=qs('#timeline-caption');
+chapters.forEach(ch=>{const pic=document.createElement('img');pic.className='mobile-evidence';pic.src=ch.dataset.image;pic.alt=ch.dataset.caption;qs('h3',ch).after(pic)});
+if(chapters.length && timelineImage){
+  let pendingChapter;const chapterObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{
+    if(!entry.isIntersecting) return;
+    chapters.forEach(c=>c.classList.remove('active')); entry.target.classList.add('active');
+    const frame=timelineImage.closest('.evidence-frame'); frame.classList.add('changing');
+    clearTimeout(pendingChapter);pendingChapter=setTimeout(()=>{timelineImage.src=entry.target.dataset.image; timelineTime.textContent=entry.target.dataset.time; timelineCaption.textContent=entry.target.dataset.caption; frame.classList.remove('changing');},500);
+    const index=chapters.indexOf(entry.target); qsa('.room-code span').forEach((digit,i)=>digit.style.transform=i<=index?`translateY(-${Math.min(index,3)}px)`:'');
+  }),{rootMargin:'-32% 0px -45% 0px',threshold:0}); chapters.forEach(c=>chapterObserver.observe(c));
+  qsa('.clue-button').forEach(btn=>btn.addEventListener('click',()=>btn.nextElementSibling.classList.toggle('open')));
+}
+</script>
+</body>
+</html>
